@@ -1,0 +1,96 @@
+{
+  "version": "research-evaluation-v1-2026-11-12",
+  "read_only": true,
+  "title": "Weave Research Evaluation",
+  "description": "Fixed FYP evaluation evidence. These figures are not live operational task statistics and are not combined into a single accuracy value.",
+  "source_files": [
+    "docs/evaluation/router_v04_final_evaluation.md",
+    "docs/evaluation/professional_45_v04_live/metrics.json",
+    "docs/evaluation/professional_45_v04_live/metrics_summary.md",
+    "docs/evaluation/trigger_reliability_45/reliability_metrics.json",
+    "docs/evaluation/trigger_reliability_45/trigger_reliability_report.md"
+  ],
+  "collections": [
+    {
+      "id": "router_v04_frozen",
+      "name": "Frozen Router v0.4 benchmark",
+      "subtitle": "Later frozen Router v0.4 benchmark — not the earlier historical 40-task diagnostic split",
+      "sample_size": 40,
+      "status": "Untouched final evaluation",
+      "provenance": "Frozen Router v0.4 final benchmark; benchmark SHA-256 064b500f71617091ecb2075e71283ac1e580df4893e5a693dfc0221c0a76a95f. References are researcher/rubric annotations, not independently human-verified ground truth.",
+      "metrics": [
+        {"metric": "Exact route accuracy", "result": "31/40 (77.5%)", "interpretation": "Exact agreement with the frozen reference route.", "limitations": "The benchmark is stratified with five tasks for each of eight routes; it is not an estimate of natural SME workload prevalence."},
+        {"metric": "Mean Jaccard", "result": "0.883", "interpretation": "Average capability-set overlap with the reference route.", "limitations": "Set overlap does not establish professional correctness."},
+        {"metric": "Micro precision / recall / F1", "result": "1.000 / 0.850 / 0.919", "interpretation": "Capability-level performance across all 40 rows.", "limitations": "No over-routes; nine under-routes. Micro F1 is not an overall task-completion score."}
+      ],
+      "agent_metrics": [
+        {"agent": "Document", "precision": 1.0, "recall": 1.0, "f1": 1.0, "tp": 20, "fp": 0, "fn": 0},
+        {"agent": "Research", "precision": 1.0, "recall": 0.95, "f1": 0.974, "tp": 19, "fp": 0, "fn": 1},
+        {"agent": "Drafting", "precision": 1.0, "recall": 0.6, "f1": 0.75, "tp": 12, "fp": 0, "fn": 8}
+      ],
+      "baselines": [
+        {"name": "Router v0.2.1", "exact": "6/40 (15.0%)", "micro_f1": 0.6},
+        {"name": "Router v0.3", "exact": "10/40 (25.0%)", "micro_f1": 0.632},
+        {"name": "Router v0.4", "exact": "31/40 (77.5%)", "micro_f1": 0.919}
+      ],
+      "limitations": [
+        "Frozen benchmark references are researcher/rubric annotations rather than independently expert-validated ground truth.",
+        "The stratified composition is not a probability sample of professional work.",
+        "This is a fixed evaluation collection, not live operational accuracy."
+      ]
+    },
+    {
+      "id": "professional_45_v04",
+      "name": "Professional-domain Router v0.4 evaluation",
+      "subtitle": "Held-out professional-domain evaluation, separate from the frozen benchmark",
+      "sample_size": 45,
+      "status": "Completed 45/45 real predictions",
+      "provenance": "Route proposals were AI-assisted and reviewed and approved by the researcher. They are researcher-approved routing references, not independently expert-validated ground truth.",
+      "metrics": [
+        {"metric": "Exact route accuracy", "result": "18/45 (40.0%)", "interpretation": "Exact agreement with researcher-approved routing references.", "limitations": "Wilson 95% interval 27.0%–54.5%; one live pass; references are not independent expert ground truth."},
+        {"metric": "Micro precision / recall / F1", "result": "0.967 / 0.750 / 0.845", "interpretation": "Capability-level performance across all successful rows.", "limitations": "The 27 routing mismatches are successful responses that disagree with the approved references."},
+        {"metric": "Macro precision / recall / F1", "result": "0.964 / 0.734 / 0.824", "interpretation": "Unweighted mean across Document, Research and Drafting.", "limitations": "Macro and micro values answer different questions and are not combined into one accuracy score."}
+      ],
+      "agent_metrics": [
+        {"agent": "Document", "precision": 0.9487, "recall": 0.881, "f1": 0.9136, "tp": 37, "fp": 2, "fn": 5},
+        {"agent": "Research", "precision": 0.9444, "recall": 0.5152, "f1": 0.6667, "tp": 17, "fp": 1, "fn": 16},
+        {"agent": "Drafting", "precision": 1.0, "recall": 0.8049, "f1": 0.8919, "tp": 33, "fp": 0, "fn": 8}
+      ],
+      "role_metrics": [
+        {"role": "Legal Assistant", "exact": "4/15 (26.7%)", "wilson_95": "10.9%–52.0%", "micro_f1": 0.8219, "macro_f1": 0.7891},
+        {"role": "Regulatory Affairs", "exact": "8/15 (53.3%)", "wilson_95": "30.1%–75.2%", "micro_f1": 0.8571, "macro_f1": 0.8526},
+        {"role": "Law Firm Partner", "exact": "6/15 (40.0%)", "wilson_95": "19.8%–64.3%", "micro_f1": 0.8571, "macro_f1": 0.7835}
+      ],
+      "limitations": [
+        "Researcher-approved routing references are not independently expert-validated ground truth.",
+        "The 45 tasks are a balanced professional-domain set, not a demonstrated probability sample.",
+        "The difference from the frozen benchmark is not a controlled causal measure of generalisation.",
+        "Only one live evaluation pass was run; role comparisons are descriptive."
+      ]
+    },
+    {
+      "id": "trigger_reliability_45",
+      "name": "Trigger annotation reliability study",
+      "subtitle": "Human annotation reliability, separate from classifier and router evaluation",
+      "sample_size": 45,
+      "status": "Verified complete original pairs",
+      "provenance": "45 professional tasks with two original independent Trigger ratings (90 ratings). Final adjudications are kept separate and are not counted as independent agreement.",
+      "metrics": [
+        {"metric": "Observed agreement", "result": "32/45 (71.11%)", "interpretation": "Original Jun/Chris ratings agree on 32 tasks.", "limitations": "Human annotation reliability is not model accuracy."},
+        {"metric": "Cohen's κ (unweighted)", "result": "0.4739", "interpretation": "Agreement above chance defined by the observed marginals.", "limitations": "Descriptive paired-bootstrap 95% interval 0.2428–0.6870; two specific raters and 45 tasks."},
+        {"metric": "Expected agreement by chance", "result": "45.09%", "interpretation": "Chance agreement from each annotator's observed category marginals.", "limitations": "The study includes the literal third category 'Unclear / insufficient context'."}
+      ],
+      "limitations": [
+        "The interval is conditional on the 45 tasks and these two raters; it is not a population-of-raters interval.",
+        "Annotation conditions, blinding and guide details are not independently provable from the CSV alone.",
+        "This does not establish TRIBE validity, classifier accuracy or router performance."
+      ]
+    }
+  ],
+  "interpretation_guardrails": [
+    "Do not combine independent evaluation metrics into one overall accuracy value.",
+    "Do not present live task outcomes as research benchmark results.",
+    "Do not imply the frozen and professional benchmark difference is a controlled causal measure of generalisation.",
+    "Do not edit frozen evaluation files to suit presentation."
+  ]
+}

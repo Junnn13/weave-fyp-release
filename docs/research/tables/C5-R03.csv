@@ -1,0 +1,4 @@
+agent,tp,fp,fn,precision,recall,f1
+document,20,0,0,1.0,1.0,1.0
+research,19,0,1,1.0,0.95,0.9743589743589743
+drafting,12,0,8,1.0,0.6,0.75

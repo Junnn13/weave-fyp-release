@@ -1,0 +1,4 @@
+role,tasks,exact_matches,accuracy
+Law Firm Partner,15,6,0.4
+Legal Assistant,15,4,0.26666666666666666
+Regulatory Affairs,15,8,0.5333333333333333

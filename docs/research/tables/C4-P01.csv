@@ -1,0 +1,4 @@
+dataset,rows,blank_text,duplicate_text,normalized_duplicates,blank_TRIBE_fields
+Original 194,194,0,0,0,0
+Structured 264,264,0,0,0,0
+Naturalized 264,264,0,0,0,0

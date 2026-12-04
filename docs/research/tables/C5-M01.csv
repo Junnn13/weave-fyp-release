@@ -1,0 +1,6 @@
+dimension,accuracy,macro_f1
+Trigger,0.75,0.7474747474747474
+Recurrence,0.65,0.46066252587991724
+Information_Dependency,0.65,0.4331154684095861
+Beneficiary,0.675,0.5637949121426699
+Execution_Complexity,0.65,0.3363691560412872

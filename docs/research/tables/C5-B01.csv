@@ -1,0 +1,4 @@
+condition,exact_matches,tasks,accuracy
+keyword,1,40,0.025
+tfidf,15,40,0.375
+oracle,15,40,0.375

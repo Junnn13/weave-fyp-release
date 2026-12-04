@@ -1,0 +1,67 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+node_modules/
+.next/
+.next-p62/
+.DS_Store
+.vscode/
+.idea/
+.local-documents/
+backend/.local-documents/
+
+# Generated evaluation outputs
+outputs/**
+!outputs/.gitkeep
+**/evaluation/generated/
+**/evaluation/results/
+
+# Generated model binaries
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+
+# Private persistent operational history
+backend/.local-tasks/
+
+# Private protected-tunnel runtime, binary, cookies and demo database
+.local-cloudflare-p41/
+
+# Merge with the candidate's existing ignore rules.
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.lock
+*.db
+*.db-*
+*.log
+.venv/
+venv/
+node_modules/
+.next/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+*.tsbuildinfo
+.local*/
+.weave-uploads/
+outputs/
+# Ignore archives by default; reviewed release artifacts may be explicitly admitted.
+*.zip
+*.tar.gz
+
+.next-*/

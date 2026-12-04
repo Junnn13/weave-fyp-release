@@ -1,0 +1,4 @@
+condition,tasks,exact_matches,accuracy,micro_f1_saved
+router_v021,40,6,0.15,0.6
+router_v03,40,10,0.25,0.631578947368421
+router_v04,40,31,0.775,0.9189189189189189

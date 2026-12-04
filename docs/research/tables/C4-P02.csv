@@ -1,0 +1,29 @@
+dataset,dimension,label,count,percentage
+Original v1 (194),Trigger,External,108,55.670103092783506
+Original v1 (194),Trigger,Internal,86,44.329896907216494
+Original v1 (194),Recurrence,Ad-hoc recurring,96,49.48453608247423
+Original v1 (194),Recurrence,Recurring,79,40.72164948453608
+Original v1 (194),Recurrence,One-time,19,9.793814432989691
+Original v1 (194),Information_Dependency,Internal only,102,52.57731958762887
+Original v1 (194),Information_Dependency,Hybrid,89,45.876288659793815
+Original v1 (194),Information_Dependency,External only,3,1.5463917525773196
+Original v1 (194),Beneficiary,Internal,105,54.123711340206185
+Original v1 (194),Beneficiary,Client-facing,62,31.958762886597935
+Original v1 (194),Beneficiary,Regulatory-facing,27,13.917525773195877
+Original v1 (194),Execution_Complexity,Conditional,129,66.49484536082474
+Original v1 (194),Execution_Complexity,Sequential,60,30.927835051546392
+Original v1 (194),Execution_Complexity,Atomic,5,2.5773195876288657
+v2b development (264),Trigger,Internal,135,51.13636363636363
+v2b development (264),Trigger,External,129,48.86363636363637
+v2b development (264),Recurrence,Ad-hoc recurring,102,38.63636363636363
+v2b development (264),Recurrence,One-time,88,33.33333333333333
+v2b development (264),Recurrence,Recurring,74,28.030303030303028
+v2b development (264),Information_Dependency,Internal only,133,50.378787878787875
+v2b development (264),Information_Dependency,Hybrid,105,39.77272727272727
+v2b development (264),Information_Dependency,External only,26,9.848484848484848
+v2b development (264),Beneficiary,Internal,138,52.27272727272727
+v2b development (264),Beneficiary,Client-facing,70,26.515151515151516
+v2b development (264),Beneficiary,Regulatory-facing,56,21.21212121212121
+v2b development (264),Execution_Complexity,Conditional,148,56.060606060606055
+v2b development (264),Execution_Complexity,Sequential,74,28.030303030303028
+v2b development (264),Execution_Complexity,Atomic,42,15.909090909090908

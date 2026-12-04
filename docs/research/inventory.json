@@ -1,0 +1,118 @@
+{
+  "tables/C4-D01.csv": {
+    "sha256": "fb308d2553e418afc02e71023fc724d281eaf57b2522230e37f1ef9c6c6745aa",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-D01.csv"
+  },
+  "tables/C4-D03.csv": {
+    "sha256": "14cccb9154c4d8e6e94f49a9b76663c399b45a8cce7091441ff6c5918ed7fb4f",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-D03.csv"
+  },
+  "tables/C4-E01.csv": {
+    "sha256": "bd9982d85e8c3ca8752c02529fabde0de90265bcfe2575563b1c89f3ca1bd9d2",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-E01.csv"
+  },
+  "tables/C4-E03.csv": {
+    "sha256": "0bcfc3adf06d56ed9f209d0d9eb3a9f5dc86ad40c98974ca54fe03513542e655",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-E03.csv"
+  },
+  "tables/C4-M02.csv": {
+    "sha256": "87fe980afeb52d29b830f7297348417f16f642d58bc58ae3f11aff190d587d49",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-M02.csv"
+  },
+  "tables/C4-P01.csv": {
+    "sha256": "f5558c62dcaab141161cfa348def101b2ba709cb69d69770fc2335021518bc52",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-P01.csv"
+  },
+  "tables/C4-P02.csv": {
+    "sha256": "a67581b1ed1b2ed069dcc7e10bf20235488f062fa2227168e60df1f8cef0a06e",
+    "saved_source": "docs/fyp_evidence_package/tables/C4-P02.csv"
+  },
+  "tables/C5-B01.csv": {
+    "sha256": "5c6f7f75c7e72253d5dd946f9f391d70e401d25c2d6e79adec2b997764dae099",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-B01.csv"
+  },
+  "tables/C5-F01.csv": {
+    "sha256": "ecb782f9eea5d1a3cd9e0fd7e88ba003a11660b792f21bbcf5f1a023a5f84cf8",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-F01.csv"
+  },
+  "tables/C5-F03.csv": {
+    "sha256": "77724fd15b110106450983b0558d2ad5532b79bbf67896011190275f84b558d4",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-F03.csv"
+  },
+  "tables/C5-K01.csv": {
+    "sha256": "8eb18302f17147a4e1bbc53ed6f1c529f05cf0b2346bf773645bbfb234b1d7d8",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-K01.csv"
+  },
+  "tables/C5-M01.csv": {
+    "sha256": "c3695b47208336b9c1fe1118926ee4a4864d0621e0cedc9c76bb377b779234ba",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-M01.csv"
+  },
+  "tables/C5-M03.csv": {
+    "sha256": "34d0b0973b8d8307a5431e52f1b241c08ea8ed44dcd12a9cdabad279fb897275",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-M03.csv"
+  },
+  "tables/C5-Q01.csv": {
+    "sha256": "29fede2a8c23aa90bc62c7bcb26fcddd1b82a5fbbfdf8db0fbbb8594edf7c0a0",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-Q01.csv"
+  },
+  "tables/C5-Q03.csv": {
+    "sha256": "e8e6429a5855529e6961e3c258605777d463eee305cbc32cd2e3dcbf120cda82",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-Q03.csv"
+  },
+  "tables/C5-R01.csv": {
+    "sha256": "a471f7fb974a80817ae8f8827fc11c8b82fb9c2dd3e066ea625af6d72ceb3217",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-R01.csv"
+  },
+  "tables/C5-R03.csv": {
+    "sha256": "e2d2b413117ec4fb3e398a0ebeb47e0f16f7c871a8938eef47ca8f41e76e9447",
+    "saved_source": "docs/fyp_evidence_package/tables/C5-R03.csv"
+  },
+  "figures/C4-D02.png": {
+    "sha256": "90e8b98e963fcc11526b683fbaa1e78fb6922b924878f2941fc4b6c15fd51c6a",
+    "saved_source": "docs/fyp_evidence_package/figures/C4-D02.png"
+  },
+  "figures/C4-D04.png": {
+    "sha256": "46e1b0771739d97987ef34b601d60cdecc29cdff8921c07d0bf18e080de7b2cc",
+    "saved_source": "docs/fyp_evidence_package/figures/C4-D04.png"
+  },
+  "figures/C5-M04.png": {
+    "sha256": "d34f56ae5de679a662889ce550dfd7151b1384de90eb61463ca94d354a24ebde",
+    "saved_source": "docs/fyp_evidence_package/figures/C5-M04.png"
+  },
+  "figures/C5-R02.png": {
+    "sha256": "deb50b6768c5f68b0e0e52c6ae3883188d6612e554898e3cb195607e865b8459",
+    "saved_source": "docs/fyp_evidence_package/figures/C5-R02.png"
+  },
+  "figures/C5-Q02.png": {
+    "sha256": "c100b5be41218bdbeb6c0945f74714f93002504199fc3985a49a4da14f0ef5b2",
+    "saved_source": "docs/fyp_evidence_package/figures/C5-Q02.png"
+  },
+  "figures/C5-K02.png": {
+    "sha256": "b9c545c8b2076bd36ec70f3ae71289bdb2a272e07bf2a6cf2c10e3066a7db18d",
+    "saved_source": "docs/fyp_evidence_package/figures/C5-K02.png"
+  },
+  "code_screenshots/SC-05-01.png": {
+    "sha256": "ab2bd7d74cf1866ecdb7d11cc04a7103f1602556cfe87ebcc4f918307ad4d9a2",
+    "saved_source": "docs/fyp_evidence_package/code_screenshots/SC-05-01.png"
+  },
+  "notebooks/04_inter_rater_reliability.ipynb": {
+    "sha256": "a166605f08ce314ada1746ef16c8e3a5f2b055eb5ceaebebf513627cfcf709b8",
+    "saved_source": "docs/fyp_notebooks/04_inter_rater_reliability.ipynb"
+  },
+  "notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb": {
+    "sha256": "eb9124c9b931d1354065329b9c71892ff3cce771435181adbdbb0e534de720fb",
+    "saved_source": "docs/fyp_notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb"
+  },
+  "notebooks/07_frozen_router_v04_benchmark.ipynb": {
+    "sha256": "ba4689eb5e8977156856f055348488b89c2fb49731fbca4613fb1473ed39b70c",
+    "saved_source": "docs/fyp_notebooks/07_frozen_router_v04_benchmark.ipynb"
+  },
+  "notebooks/08_professional_domain_routing_evaluation.ipynb": {
+    "sha256": "bfdc346117b9de23fee159ac9eea48c91b3f5752e4d45067140d894d3dd76afa",
+    "saved_source": "docs/fyp_notebooks/08_professional_domain_routing_evaluation.ipynb"
+  },
+  "final-classification.csv": {
+    "sha256": "16813d11b948677e4dccb3af4f6ea47ea8d800b2fdd66fdf9d2a6e32b8a9df4e",
+    "saved_source": "docs/evaluation/phase5_final_tribe_evaluation.md (Final comparison table; released CSV transcription)"
+  }
+}

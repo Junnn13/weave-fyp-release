@@ -1,0 +1,16 @@
+model,dimension,accuracy,macro_f1
+linear_svm,Trigger,0.55,0.5054945054945055
+linear_svm,Recurrence,0.4,0.2933057280883368
+linear_svm,Information_Dependency,0.625,0.3466042154566744
+linear_svm,Beneficiary,0.625,0.45074224021592446
+linear_svm,Execution_Complexity,0.425,0.31153641679957467
+logistic_regression,Trigger,0.525,0.4861392832995267
+logistic_regression,Recurrence,0.425,0.32249322493224936
+logistic_regression,Information_Dependency,0.65,0.3888888888888889
+logistic_regression,Beneficiary,0.675,0.5662337662337662
+logistic_regression,Execution_Complexity,0.575,0.3806146572104019
+multinomial_naive_bayes,Trigger,0.5,0.45054945054945056
+multinomial_naive_bayes,Recurrence,0.5,0.22598870056497175
+multinomial_naive_bayes,Information_Dependency,0.675,0.26865671641791045
+multinomial_naive_bayes,Beneficiary,0.6,0.25
+multinomial_naive_bayes,Execution_Complexity,0.175,0.09929078014184396

@@ -1,0 +1,5 @@
+model,tasks,mean_dimension_macro_f1,exact_five_dimension_matches
+Multinomial Naive Bayes,40,0.2589,0
+Logistic Regression,40,0.4289,3
+Linear SVM,40,0.3815,1
+DeepSeek,40,0.7880,13

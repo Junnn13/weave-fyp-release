@@ -1,0 +1,4 @@
+Information_Dependency,Atomic,Conditional,Sequential
+External only,24,1,1
+Hybrid,1,71,33
+Internal only,17,76,40

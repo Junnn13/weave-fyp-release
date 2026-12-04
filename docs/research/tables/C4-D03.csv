@@ -1,0 +1,10 @@
+source_family,origin,records
+AutomationBench_finance,Dataset v1,42
+AutomationBench_hr,Dataset v1,35
+AutomationBench_operations,Dataset v1,24
+AutomationBench_support,Dataset v1,28
+CRMArena-Pro,Dataset v2 augmentation,8
+FORTE,Dataset v2 augmentation,6
+Harvey Legal Agent Benchmark,Dataset v2 augmentation,18
+O*NET,Dataset v2 augmentation,78
+Reddit,Dataset v1,25

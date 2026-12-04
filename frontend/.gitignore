@@ -1,0 +1,12 @@
+.next/
+node_modules/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+artifacts/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
