@@ -19,7 +19,7 @@ The application includes document management and preview, task submission, class
 
 ## Local installation
 
-The supported installation target is Linux, including Ubuntu under WSL 2 on Windows. Native Windows is not supported by this release because the application relies on POSIX file permissions, no-follow file operations, directory descriptors and file locking. Store the clone in the Linux filesystem (for example `~/projects/weave-fyp`), not `/mnt/c`.
+Use Linux or Ubuntu 24.04 under WSL 2. The application relies on POSIX file permissions, no-follow file operations, directory descriptors and file locking. Keep the clone in the Ubuntu filesystem, for example `~/projects/weave-fyp-release`.
 
 Requirements:
 - Python 3.12 for the hash-pinned Linux dependency set.
@@ -27,7 +27,7 @@ Requirements:
 - Internet access for dependencies and live provider requests.
 - Your own DeepSeek API key and, for live research, your own Brave Search API key. Provider usage may incur charges. No credentials are distributed with this project.
 
-### Windows: WSL 2
+### Set up WSL 2 on Windows
 
 In an administrator PowerShell window, if WSL is not installed:
 
@@ -35,7 +35,7 @@ In an administrator PowerShell window, if WSL is not installed:
 wsl --install -d Ubuntu-24.04
 ```
 
-Restart if prompted, open Ubuntu and create its local user. Run the remaining commands inside Ubuntu, not PowerShell. Check your WSL version with `wsl -l -v` from Windows. Use WSL version 2.
+Restart if prompted, open Ubuntu and create its local user. In Windows PowerShell, run `wsl -l -v` and confirm that Ubuntu shows version 2. If it shows version 1, run `wsl --set-version Ubuntu-24.04 2`, using the exact distribution name shown in the list. Run the installation and service commands below in Ubuntu.
 
 ### Linux / WSL prerequisites
 
@@ -51,14 +51,37 @@ npm --version
 
 Install an appropriate Node.js release for Linux if the existing Node version is absent or too old. See https://nodejs.org/en/download for installation options. Do not use the Windows Node installation from inside WSL.
 
-Authenticate to GitHub in Ubuntu with an account that has access to this repository. For example, use GitHub CLI with `gh auth login --hostname github.com --git-protocol https --web` and `gh auth setup-git`. Clone with the GitHub **Code → HTTPS** URL and enter the cloned directory. Run the following from its root.
+Clone the repository and run setup from its root.
 
 ```bash
+mkdir -p ~/projects
+cd ~/projects
+git clone https://github.com/Junnn13/weave-fyp-release.git
+cd weave-fyp-release
 bash scripts/setup_local.sh
 .venv/bin/python scripts/local_weave.py configure
 ```
 
-The configuration prompt accepts credentials without echoing them and creates a local application password (minimum 16 characters). Generate API keys through https://platform.deepseek.com/ and https://api-dashboard.search.brave.com/. The private configuration is written to `~/.config/weave-fyp-local/config.env` with owner-only permissions; the supplied `.env.example` is documentation, not a file to populate and commit. The setup does not copy credentials, sessions or data from another installation.
+### Protect and correct local configuration
+
+The configuration prompt hides what you type. Use your own [DeepSeek API key](https://platform.deepseek.com/) and, for live research, a [Brave Search API key](https://api-dashboard.search.brave.com/). Choose a local application password of at least 16 characters.
+
+The launcher stores the API keys and a scrypt hash of the application password in `~/.config/weave-fyp-local/config.env`. It creates the directory with mode `700` and the file with mode `600`, checks ownership and rejects symlinks. The keys are readable by your Ubuntu user. Keep them out of the clone, including `.env.example`, which is a configuration reference.
+
+To correct a key, stop the backend and open the existing file in a local Ubuntu editor.
+
+```bash
+nano ~/.config/weave-fyp-local/config.env
+```
+
+Replace the value on the existing `DEEPSEEK_API_KEY=` or `BRAVE_API_KEY=` line. Keep one assignment per key, keep `WEAVE_PASSWORD_HASH` intact and use `BRAVE_API_KEY=''` if you are leaving Brave Search unconfigured. Save the file and restart the backend. If the editor changed the permissions, run the following as the Ubuntu user who owns the configuration.
+
+```bash
+chmod 700 ~/.config/weave-fyp-local
+chmod 600 ~/.config/weave-fyp-local/config.env
+```
+
+The `configure` command refuses to overwrite an existing configuration.
 
 ### Start the application
 
@@ -74,7 +97,7 @@ Terminal 2, from the same clone root:
 .venv/bin/python scripts/local_weave.py frontend
 ```
 
-Open **http://localhost:3000** in your browser and sign in with the password you chose. Leave both terminals running. The backend is on port 8002; its root is not an application page. Stop either service with Ctrl+C. Neither service needs a public tunnel or access to another machine.
+Open **http://127.0.0.1:3000/** in your browser and sign in with the password you chose. Leave both terminals running. The frontend uses port 3000 and the backend uses port 8002. Both bind to the Linux loopback interface. Stop each service with Ctrl+C in its terminal.
 
 To check process liveness, use a third terminal:
 
@@ -82,7 +105,35 @@ To check process liveness, use a third terminal:
 .venv/bin/python scripts/local_weave.py check
 ```
 
-A healthy response does not confirm provider readiness. Live requests require working API credentials and internet access. Local data is stored outside the repository at `~/.local/share/weave-fyp-local/`. Use a fresh Linux user or isolated test environment for independent clean-install verification. Do not overwrite an existing user's configuration or database.
+A healthy response confirms that the services respond. Live requests also require working API credentials and internet access. Uploaded documents and SQLite databases are stored outside the repository at `~/.local/share/weave-fyp-local/` and persist across restarts.
+
+### Optional one-click startup on Windows
+
+This example follows the Dell test workflow of starting both WSL services and opening the Windows browser. Complete setup and configuration first. Create a local file named `Start Weave.cmd` in Windows, outside the clone. Replace the distribution and clone path with the values from `wsl -l -v` in PowerShell and `pwd` in Ubuntu.
+
+```bat
+@echo off
+setlocal
+set "DISTRO=Ubuntu-24.04"
+set "CLONE=/home/YOUR_UBUNTU_USER/projects/weave-fyp-release"
+
+start "Weave backend" wsl.exe -d "%DISTRO%" --cd "%CLONE%" -- bash -lic ".venv/bin/python scripts/local_weave.py backend"
+start "Weave frontend" wsl.exe -d "%DISTRO%" --cd "%CLONE%" -- bash -lic ".venv/bin/python scripts/local_weave.py frontend"
+
+powershell.exe -NoProfile -Command "$url='http://127.0.0.1:3000'; $deadline=(Get-Date).AddSeconds(60); while ((Get-Date) -lt $deadline) { try { if ((Invoke-WebRequest -UseBasicParsing -Uri ($url + '/api/weave/health') -TimeoutSec 2).StatusCode -eq 200) { Start-Process ($url + '/'); exit 0 } } catch {}; Start-Sleep -Seconds 1 }; exit 1"
+if errorlevel 1 (
+    echo Weave did not become ready. Check both service windows.
+    pause
+)
+```
+
+Double-click the file when Weave is stopped. It opens the browser after the frontend can reach the backend health endpoint. Leave both service windows running and stop each service with Ctrl+C. Keep Windows security settings in place. If your Windows policy blocks the launcher, use the two Ubuntu terminals above.
+
+## Dell laptop deployment acceptance
+
+The project owner verified the release candidate from a clean GitHub clone on a Dell laptop running Ubuntu 24.04 under WSL 2. The checks covered README installation, all eight capability routing combinations, unsupported-action handling, document uploads, live research, drafting, PDF and DOCX exports, Task History, Intelligence Overview, workflow traceability, restart and database persistence, and one-click startup with automatic browser opening.
+
+The final Document → Research → Drafting workflow processed four documents and retrieved six online sources. One Drafting structured-output validation failure succeeded on retry. This was functional acceptance testing. AI reasoning, coverage of relevant sources and factual accuracy remain limited and require human review.
 
 ## Try a workflow
 
@@ -125,12 +176,15 @@ Run these checks after setup from the clone root. The frontend HTTP tests start 
 
 ## Troubleshooting
 
-- `Not Found` at port 8002: open the frontend on port 3000 instead.
-- Health check succeeds but execution fails: inspect the stage diagnostics. Verify provider credentials and network access; an HTTP 200 alone does not establish valid JSON or successful workflow fulfilment.
-- Port occupied: identify the existing process and stop only your own confirmed application instance. Do not kill unrelated processes.
-- Login or storage issues: use the Linux filesystem, ensure configuration and storage are owner-only, and do not disable the security controls.
-- If configuration changes, restart the backend to load the new settings. Never paste credentials into issues or share the private config file.
+- If `http://localhost:3000/` fails in the Windows browser, open **http://127.0.0.1:3000/** and sign in there. Use the same address throughout the session. A `Not Found` response at port 8002 means you reached the backend root. Open port 3000 for the UI.
+- Run `wsl` commands in Windows PowerShell. Run `sudo apt`, `bash scripts/setup_local.sh` and `.venv/bin/python` inside Ubuntu. If you are in PowerShell, run `wsl -d Ubuntu-24.04` to enter Ubuntu, then `cd ~/projects/weave-fyp-release`.
+- For an occupied port, run `ss -ltnp '( sport = :3000 or sport = :8002 )'` in Ubuntu. To check Windows listeners, run `Get-NetTCPConnection -State Listen -LocalPort 3000,8002` in PowerShell. If an earlier Weave instance owns the port, stop it with Ctrl+C in its service terminal. If another app owns the port, arrange to free the port before using the documented launcher.
+- If the health check passes but a workflow fails, inspect the stage diagnostics and check the provider key and internet access. Restart the backend after correcting a key. Keep the private configuration file and credentials out of support requests.
 
 ## Responsible use
 
 Use synthetic or otherwise authorised material during testing. Live tasks can transmit relevant input and evidence to the configured external providers. Review their terms and data-handling policies. The app is local-only by default, not an enterprise production deployment. Public repository access is not access to a running hosted application. Redistribution of third-party datasets and libraries remains subject to their own terms; repository publication does not override those terms.
+
+## Licensing
+
+The project source is shared for assessment. The owner has granted no general code license. Third-party dependencies and research sources retain their own terms. See the [research source terms and access notes](docs/research/README.md#source-terms-and-access) for the scope of the saved evidence.
