@@ -1,6 +1,6 @@
 # Weave
 
-Weave is an intelligent multi-agent orchestration prototype for legal and regulatory compliance workflows. It classifies natural-language tasks using the five-dimensional TRIBE taxonomy, selects supported capabilities through a separate router, and coordinates specialised agents to produce evidence-linked, reviewable outputs.
+Weave is a research prototype for multi-agent orchestration in legal and regulatory compliance workflows. It classifies natural-language tasks using the five-dimensional TRIBE taxonomy, selects supported capabilities through a separate router, and coordinates specialised agents to produce evidence-linked, reviewable outputs.
 
 ## Architecture
 
@@ -15,13 +15,14 @@ Browser → Next.js → FastAPI
                       SQLite: task history, sessions and artifact metadata
 ```
 
-The application includes document management and preview, task submission, classification and routing explanations, execution records, document and public-source evidence, report generation, human review, file export, task history and operational analytics. It is a research prototype, not a substitute for professional legal review. It does not carry out autonomous external business actions.
+The application supports document upload and preview, live research, drafting, human review, and PDF and DOCX export. Task History provides access to saved results and workflow details. Intelligence Overview presents classification, routing, execution and fulfilment analytics.
 
 ## Local installation
 
 Use Linux or Ubuntu 24.04 under WSL 2. The application relies on POSIX file permissions, no-follow file operations, directory descriptors and file locking. Keep the clone in the Ubuntu filesystem, for example `~/projects/weave-fyp-release`.
 
-Requirements:
+### Requirements
+
 - Python 3.12 for the hash-pinned Linux dependency set.
 - Linux Node.js 22.22 or newer in the Node 22 series, or Node 24+, with npm and Git. Verified with Python 3.12.3, Node.js 22.22.2 and npm 10.9.7.
 - Internet access for dependencies and live provider requests.
@@ -62,7 +63,7 @@ bash scripts/setup_local.sh
 .venv/bin/python scripts/local_weave.py configure
 ```
 
-### Protect and correct local configuration
+### Local API and sign-in configuration
 
 The configuration prompt hides what you type. Use your own [DeepSeek API key](https://platform.deepseek.com/) and, for live research, a [Brave Search API key](https://api-dashboard.search.brave.com/). Choose a local application password of at least 16 characters.
 
@@ -109,7 +110,7 @@ A healthy response confirms that the services respond. Live requests also requir
 
 ### Optional one-click startup on Windows
 
-This example follows the Dell test workflow of starting both WSL services and opening the Windows browser. Complete setup and configuration first. Create a local file named `Start Weave.cmd` in Windows, outside the clone. Replace the distribution and clone path with the values from `wsl -l -v` in PowerShell and `pwd` in Ubuntu.
+After setup and configuration, create a local Windows file named `Start Weave.cmd` outside the clone. Replace the distribution and clone path with the values from `wsl -l -v` in PowerShell and `pwd` in Ubuntu.
 
 ```bat
 @echo off
@@ -129,13 +130,7 @@ if errorlevel 1 (
 
 Double-click the file when Weave is stopped. It opens the browser after the frontend can reach the backend health endpoint. Leave both service windows running and stop each service with Ctrl+C. Keep Windows security settings in place. If your Windows policy blocks the launcher, use the two Ubuntu terminals above.
 
-## Dell laptop deployment acceptance
-
-The project owner verified the release candidate from a clean GitHub clone on a Dell laptop running Ubuntu 24.04 under WSL 2. The checks covered README installation, all eight capability routing combinations, unsupported-action handling, document uploads, live research, drafting, PDF and DOCX exports, Task History, Intelligence Overview, workflow traceability, restart and database persistence, and one-click startup with automatic browser opening.
-
-The final Document → Research → Drafting workflow processed four documents and retrieved six online sources. One Drafting structured-output validation failure succeeded on retry. This was functional acceptance testing. AI reasoning, coverage of relevant sources and factual accuracy remain limited and require human review.
-
-## Try a workflow
+## Example workflows
 
 1. Sign in and submit: `Draft a short internal update explaining that the compliance checklist is ready for review, using only the information in this request.`
 2. Upload a small non-sensitive synthetic document, preview it, and submit a task requesting analysis of that attached document.
@@ -145,8 +140,6 @@ The final Document → Research → Drafting workflow processed four documents a
    > My manager wants a short report about how we should handle scheduled waste and customer data. Can you check these four documents, look for any newer official rules, then put together something practical with the main risks, what we should check first, and anything that still needs confirming?
 
 5. Choose PDF, inspect the classification, route, execution statuses, evidence, review issues and report. Generate and open the file. Check Task History and Intelligence Overview.
-
-Live model responses and retrieval results can vary. A successful agent invocation does not establish complete task fulfilment or factual/legal correctness. Verify all regulatory findings against the cited primary sources.
 
 ## Research evaluation
 
@@ -163,7 +156,7 @@ DeepSeek's exact five-dimension agreement was 13/40 (32.5%). On a separate froze
 
 The supplementary Trigger reliability assessment found 32/45 independent agreements (71.1%) and Cohen's Kappa of 0.474. This is an annotation reliability estimate on a different task collection, not proof of an improvement caused by a revised rubric.
 
-The [saved research evidence](docs/research/README.md) documents the files, aggregate results, provenance and access routes. The included notebooks preserve their original code cells and saved output. Execution of those notebooks requires the restricted research inputs.
+The published notebooks contain the original code cells and saved outputs. Re-executing them requires restricted research inputs. See the aggregate results, provenance and access terms in the [saved research evidence](docs/research/README.md).
 
 ## Verify the installation
 
@@ -181,10 +174,12 @@ Run these checks after setup from the clone root. The frontend HTTP tests start 
 - For an occupied port, run `ss -ltnp '( sport = :3000 or sport = :8002 )'` in Ubuntu. To check Windows listeners, run `Get-NetTCPConnection -State Listen -LocalPort 3000,8002` in PowerShell. If an earlier Weave instance owns the port, stop it with Ctrl+C in its service terminal. If another app owns the port, arrange to free the port before using the documented launcher.
 - If the health check passes but a workflow fails, inspect the stage diagnostics and check the provider key and internet access. Restart the backend after correcting a key. Keep the private configuration file and credentials out of support requests.
 
-## Responsible use
+## Limitations and responsible use
 
-Use synthetic or otherwise authorised material during testing. Live tasks can transmit relevant input and evidence to the configured external providers. Review their terms and data-handling policies. The app is local-only by default, not an enterprise production deployment. Public repository access is not access to a running hosted application. Redistribution of third-party datasets and libraries remains subject to their own terms; repository publication does not override those terms.
+AI reasoning can be incomplete, source retrieval can miss relevant material, and generated drafts can contain factual or legal errors. Live model responses and retrieval results can vary. Verify regulatory findings against the cited primary sources and obtain qualified legal review before relying on the output.
+
+Weave is designed for local research use and supports analysis and drafting for human review. Live tasks can transmit relevant input and evidence to the configured external providers. Use synthetic or otherwise authorised material and review the providers' terms and data-handling policies.
 
 ## Licensing
 
-The project source is shared for assessment. The owner has granted no general code license. Third-party dependencies and research sources retain their own terms. See the [research source terms and access notes](docs/research/README.md#source-terms-and-access) for the scope of the saved evidence.
+The project source is available for academic assessment. No general code license is granted. Third-party dependencies and research sources retain their own terms. See the [research source terms and access notes](docs/research/README.md#source-terms-and-access) for the scope of the published evidence.

@@ -1,8 +1,8 @@
 # Saved research evidence
 
-This collection preserves saved aggregate results. Open the notebooks in a Jupyter-compatible viewer to inspect their existing cells and outputs, or read the CSVs and PNGs directly. The included notebooks require restricted research inputs to execute. The provider and benchmark runs were captured separately and are not rerun by the release setup.
+This collection contains aggregate results, figures and notebooks from the Weave evaluation. Open the notebooks in a Jupyter-compatible viewer to inspect the code and saved outputs. Re-execution requires restricted research inputs, and live provider responses may differ from the recorded results.
 
-[inventory.json](inventory.json) records each admitted research file, its original research path and SHA-256. To verify the saved artifacts from the repository root:
+The [evidence inventory](inventory.json) records each artifact's original research path and SHA-256 checksum. Run the following command from the repository root to verify the files.
 
 ```bash
 python3 - <<'PY'
@@ -30,13 +30,13 @@ PY
 
 The final TRIBE set used 20 OfficeBench and 20 WindowsAgentArena tasks. Its recorded dataset digest is `b3fe038e0562687acf21bbe08e57b6ec9053b3daca876e3f8f562bd3b3829f8a`. The frozen routing set is separately stratified across eight reference routes, with five tasks per route. The routing references include researcher judgments and are not independently expert-validated. The Trigger result represents agreement between two annotators on another collection. These populations and metrics should be reported separately.
 
-The app's [fixed research summary](../../backend/app/evaluation/evidence/research_evaluation_v1.json) preserves the original aggregate bytes. Its source-path strings refer to files in the full retained research record. The table above maps those results to this release's aggregate evidence.
+The application's [research summary](../../backend/app/evaluation/evidence/research_evaluation_v1.json) cites paths in the full study record. The table links the corresponding public evidence.
 
 ## Source terms and access
 
-The release includes project-authored aggregates and source links. Row-level redistribution would require checking the exact upstream revision, license scope, attribution or notices, adaptation provenance, and professional confidentiality. Contact the project owner for assessment access to the restricted study record, including the record-level source register and the six unresolved provenance mappings. Upstream access is available under each source's own terms.
+This repository provides project-authored aggregates and links to upstream sources. Redistribution of individual records depends on the source revision, license scope, attribution requirements, adaptation provenance and professional confidentiality. Six record-level provenance mappings remain unresolved. Contact the project maintainer to request assessment access to the restricted study record and source register. Each upstream source is available under its own terms.
 
-| Source family | Terms or access route and release decision |
+| Source family | Terms and access |
 | --- | --- |
 | Reddit | The public user agreement describes contributors' ownership and Reddit's license. Individual posts and extracted or adapted rows are withheld. [Reddit User Agreement](https://redditinc.com/policies/user-agreement) |
 | AutomationBench | Zapier-authored materials are MIT-licensed with scope exclusions for represented third-party schemas. Task rows are withheld in this release. [AutomationBench license](https://github.com/zapier/AutomationBench/blob/main/LICENSE) |
@@ -50,4 +50,4 @@ The release includes project-authored aggregates and source links. Row-level red
 | WindowsAgentArena | The benchmark repository uses the MIT license. The final TRIBE records are withheld. Microsoft software and separately linked content have their own terms. [WindowsAgentArena license](https://github.com/microsoft/WindowsAgentArena/blob/main/LICENSE) |
 | Professional records and Trigger labels | The release carries aggregates only. Task wording, client information, individual ratings, adjudications, workbooks, and record-level predictions remain in the restricted study record. |
 
-The full notebook replay bundle, browser captures with retained task history, internal reports, raw provider logs, private benchmark rows, upstream source documents and archive files are held outside this repository. Connecting to a current provider will produce current results and cannot recover the exact captured responses. The project owner provides source access for assessment and has not granted a general code license. Third-party components retain their own terms.
+The public evidence excludes restricted benchmark records and underlying source documents. See the [project licensing statement](../../README.md#licensing).
