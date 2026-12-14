@@ -1,36 +1,4 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-*.egg-info/
-node_modules/
-.next/
-.next-p62/
-.DS_Store
-.vscode/
-.idea/
-.local-documents/
-backend/.local-documents/
-
-# Generated evaluation outputs
-outputs/**
-!outputs/.gitkeep
-**/evaluation/generated/
-**/evaluation/results/
-
-# Generated model binaries
-*.joblib
-*.pkl
-*.pickle
-*.onnx
-
-# Private persistent operational history
-backend/.local-tasks/
-
-# Private protected-tunnel runtime, binary, cookies and demo database
-.local-cloudflare-p41/
-
+# Local configuration and credentials
 .env
 .env.*
 !.env.example
@@ -38,6 +6,10 @@ backend/.local-tasks/
 *.pem
 *.key
 *.p12
+
+# Local application data and runtime state
+.local*/
+.weave-uploads/
 *.sqlite
 *.sqlite3
 *.sqlite3-*
@@ -45,22 +17,33 @@ backend/.local-tasks/
 *.db
 *.db-*
 *.log
+
+# Dependencies, caches and build outputs
 .venv/
 venv/
 node_modules/
-.next/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 .coverage
-.ipynb_checkpoints/
+.next/
+.next-*/
 *.tsbuildinfo
-.local*/
-.weave-uploads/
+
+# Generated research outputs and archives
 outputs/
-# Ignore archives by default; reviewed release artifacts may be explicitly admitted.
+**/evaluation/generated/
+**/evaluation/results/
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+.ipynb_checkpoints/
 *.zip
 *.tar.gz
 
-.next-*/
+# Editor and operating system files
+.DS_Store
+.vscode/
+.idea/

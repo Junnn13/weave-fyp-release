@@ -76,7 +76,7 @@
       "status": "Verified complete original pairs",
       "provenance": "45 professional tasks with two original independent Trigger ratings (90 ratings). Final adjudications are kept separate and are not counted as independent agreement.",
       "metrics": [
-        {"metric": "Observed agreement", "result": "32/45 (71.11%)", "interpretation": "Original Jun/Chris ratings agree on 32 tasks.", "limitations": "Human annotation reliability is not model accuracy."},
+        {"metric": "Observed agreement", "result": "32/45 (71.11%)", "interpretation": "The two independent raters agreed on 32 tasks.", "limitations": "Human annotation reliability is not model accuracy."},
         {"metric": "Cohen's κ (unweighted)", "result": "0.4739", "interpretation": "Agreement above chance defined by the observed marginals.", "limitations": "Descriptive paired-bootstrap 95% interval 0.2428–0.6870; two specific raters and 45 tasks."},
         {"metric": "Expected agreement by chance", "result": "45.09%", "interpretation": "Chance agreement from each annotator's observed category marginals.", "limitations": "The study includes the literal third category 'Unclear / insufficient context'."}
       ],
