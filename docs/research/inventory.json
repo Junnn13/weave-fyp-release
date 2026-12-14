@@ -91,12 +91,8 @@
     "sha256": "b9c545c8b2076bd36ec70f3ae71289bdb2a272e07bf2a6cf2c10e3066a7db18d",
     "saved_source": "docs/fyp_evidence_package/figures/C5-K02.png"
   },
-  "code_screenshots/SC-05-01.png": {
-    "sha256": "ab2bd7d74cf1866ecdb7d11cc04a7103f1602556cfe87ebcc4f918307ad4d9a2",
-    "saved_source": "docs/fyp_evidence_package/code_screenshots/SC-05-01.png"
-  },
   "notebooks/04_inter_rater_reliability.ipynb": {
-    "sha256": "9f5214ce666413f87e0a438454fdd645ff0bd55848a9640d9e6bd238fe405393",
+    "sha256": "769cff9046a4a2c2d278be1c0644866a409c4ceed4c401f70d82eff702b48fff",
     "saved_source": "docs/fyp_notebooks/04_inter_rater_reliability.ipynb",
     "publication_changes": "Public replay support and edited explanatory text."
   },
@@ -123,33 +119,33 @@
     "sha256": "4987ecd035884a1efa06e214fef56d6edc1287f095a9f4d2197418f909522db5"
   },
   "datasets/README.md": {
-    "sha256": "df709d72b3824717f4358e895d7ca430c1e0a73601dcc9c7e9fc2f4766ce550c"
+    "sha256": "c35291c2634248cd0de7a7fce0a26d0da474333f92b632a15ea67f6265d9375d"
   },
-  "datasets/automationbench-v1.csv": {
+  "datasets/01_original/automationbench-v1.csv": {
     "sha256": "1ca334245eb983d4416b50c3caf258092049780d1e558d006551fdefd35b9128"
   },
-  "datasets/final-tribe-40.csv": {
+  "datasets/03_final_benchmarks/final-tribe-40.csv": {
     "sha256": "0802a7541c074162f92b1cc0b5a80b24d4d7132de9f4d81a63fc0f8cef578558"
   },
-  "datasets/forte-v2.csv": {
+  "datasets/02_preprocessed/structured/forte-v2.csv": {
     "sha256": "ba05f95fd0a844a35799afac7be27f5033ead0a5826559cd4072f3f239563cd6"
   },
-  "datasets/forte-v2b.csv": {
+  "datasets/02_preprocessed/naturalised/forte-v2b.csv": {
     "sha256": "5dcf84951f83293ed0c8cd3889d9af28a3297fb7cf9f8c1e834064d6703930b7"
   },
-  "datasets/harvey-v2.csv": {
+  "datasets/02_preprocessed/structured/harvey-v2.csv": {
     "sha256": "d7ccca4beffbabd6dee0ab7074f85af1d9b41244f4c26bfb8291d2c92b454cc5"
   },
-  "datasets/harvey-v2b.csv": {
+  "datasets/02_preprocessed/naturalised/harvey-v2b.csv": {
     "sha256": "69c7427d8f83bbc4a785f4ba8e655465294a6725a4dcf04ed4939971a9cb304b"
   },
-  "datasets/onet-v2.csv": {
+  "datasets/02_preprocessed/structured/onet-v2.csv": {
     "sha256": "1cbe8d082e37d338844dcadd1bf8ddc4e4ea4d9f6993069f62c6194fcdb487e8"
   },
-  "datasets/onet-v2b.csv": {
+  "datasets/02_preprocessed/naturalised/onet-v2b.csv": {
     "sha256": "6e29ca62fe011a25bf8949b28d696bee1d6647a9cde24f7634e3e74626ff3b16"
   },
-  "datasets/trigger-confusion-matrix.csv": {
+  "datasets/04_annotation_reliability/trigger-confusion-matrix.csv": {
     "sha256": "9da73c44d1814f4b4a919fb258a5d41eb3f25e6952b2eb1f03fbdd11fb1eff52"
   },
   "licenses/AutomationBench.txt": {
@@ -204,7 +200,7 @@
     "sha256": "a364271b469fd166384ced3c0041a20835db874fbf9a4f5d79bce43ad91f04c3"
   },
   "source_manifest.json": {
-    "sha256": "a71c8dd298ff698ad183eeef60f194b0bb375f81ecb5c57905269dd7da8ec0ea"
+    "sha256": "7327ca8170fa7dc63cc48ce35813db7b13d9ef088cc0883e1423dc0223f29314"
   },
   "sources/data/evaluation/router_v04_final/results/router_v021_final_predictions.csv": {
     "sha256": "db4017775917076e7e94e69e28462c54cde54920b22f88aff430e18a5f3e39fb"

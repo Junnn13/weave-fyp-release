@@ -61,7 +61,7 @@
   },
   {
     "source": "Pooled Trigger confusion matrix",
-    "packaged_path": "datasets/trigger-confusion-matrix.csv",
+    "packaged_path": "datasets/04_annotation_reliability/trigger-confusion-matrix.csv",
     "packaged_sha256": "9da73c44d1814f4b4a919fb258a5d41eb3f25e6952b2eb1f03fbdd11fb1eff52",
     "changes": "Generalised annotator column headings and omitted status column"
   },

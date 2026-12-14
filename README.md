@@ -166,12 +166,14 @@ The research guide explains which notebook sections can be rerun from the public
 
 ## Verify the installation
 
-Run these checks after setup from the clone root. The frontend HTTP tests use loopback services and a deterministic workflow fixture. These checks run without live provider requests.
+After setup, check the installed Python dependencies and validate the frontend from the clone root.
 
 ```bash
-(cd backend && ../.venv/bin/python -m pytest -m 'not protected_benchmark' -q)
-(cd frontend && npm run lint && npm run typecheck && npm test)
+.venv/bin/python -m pip check
+(cd frontend && npm run lint && npm run typecheck)
 ```
+
+Start both services as described above, then run `.venv/bin/python scripts/local_weave.py check` to verify that the frontend can reach the local backend. These checks make no live provider requests.
 
 ## Troubleshooting
 

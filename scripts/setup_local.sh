@@ -14,7 +14,7 @@ export NEXT_TELEMETRY_DISABLED=1
 umask 077
 python3 -m venv .venv
 .venv/bin/python -m pip install --require-hashes -r backend/requirements-linux-py312.lock
-.venv/bin/python -m pip install --no-build-isolation --no-deps -e './backend[dev]'
+.venv/bin/python -m pip install --no-build-isolation --no-deps -e './backend'
 .venv/bin/python -m pip check
 (cd frontend && npm ci --legacy-peer-deps && npm run build)
 printf '\nSetup complete. Run .venv/bin/python scripts/local_weave.py configure\n'

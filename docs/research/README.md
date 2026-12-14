@@ -26,10 +26,10 @@ See the [public dataset index](datasets/README.md) for individual files.
 | --- | --- |
 | Original and development datasets | [Collection counts](tables/C4-D01.csv), [source families](tables/C4-D03.csv), [development cross-validation](tables/C4-M02.csv) |
 | Historical diagnostic split (40 tasks) | [Classification results](tables/C5-M01.csv), [routing baselines](tables/C5-B01.csv) |
-| Final TRIBE classification benchmark (40 tasks) | [Labelled dataset](datasets/final-tribe-40.csv), [model comparison](final-classification.csv), [classical results by dimension](tables/C5-M03.csv) |
+| Final TRIBE classification benchmark (40 tasks) | [Labelled dataset](datasets/03_final_benchmarks/final-tribe-40.csv), [model comparison](final-classification.csv), [classical results by dimension](tables/C5-M03.csv) |
 | Frozen capability-routing benchmark (40 tasks) | [Router comparison](tables/C5-R01.csv), [results by agent](tables/C5-R03.csv) |
 | Professional-domain routing evaluation (45 tasks) | [Results by role](tables/C5-Q01.csv), [results by agent](tables/C5-Q03.csv), [post-hoc experiment](tables/C5-F01.csv) |
-| Independent Trigger ratings (45 pairs) | [Agreement scores](tables/C5-K01.csv), [pooled confusion matrix](datasets/trigger-confusion-matrix.csv) |
+| Independent Trigger ratings (45 pairs) | [Agreement scores](tables/C5-K01.csv), [pooled confusion matrix](datasets/04_annotation_reliability/trigger-confusion-matrix.csv) |
 | Router refinement study (105 development tasks) | [Development comparison](tables/C5-F03.csv) |
 
 The final TRIBE set has 20 OfficeBench and 20 WindowsAgentArena tasks. The SHA-256 checksum of the archival CSV is `b3fe038e0562687acf21bbe08e57b6ec9053b3daca876e3f8f562bd3b3829f8a`. The public export retains the evaluated prompts and labels, links to the verified source revisions and omits the duplicated upstream instructions.
@@ -53,7 +53,7 @@ The application displays a [fixed evaluation summary](../../backend/app/evaluati
 | [09 · Router refinement comparisons](notebooks/09_router_refinement_comparisons.ipynb) | Assessor copy |
 | [10 · Agent integration and reliability](notebooks/10_agent_integration_and_reliability.ipynb) | Public integration evidence or assessor copy |
 
-Each notebook includes saved outputs from the study. The replay uses saved labels, predictions and test records. It runs offline without retraining models or calling providers. Notebook 05 includes the classifier implementation for inspection. [Implementation screenshot](code_screenshots/SC-05-01.png)
+Each notebook includes saved outputs from the study. The replay uses saved labels, predictions and test records. It runs offline without retraining models or calling providers. Notebook 05 includes the classifier implementation for inspection.
 
 From the repository root, use Python 3.12 to install the notebook dependencies and launch JupyterLab.
 
