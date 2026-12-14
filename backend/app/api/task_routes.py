@@ -135,7 +135,7 @@ async def submit(body: TaskSubmission, request: Request, response: Response,
     except ArtifactError as exc: raise HTTPException(422,{'code':exc.code,'message':str(exc)}) from None
     body = TaskRequest.model_validate(body.model_dump(exclude={'output_format'}))
     scope = scope_for(request,response)
-    # Association remains under the P1 upload browser capability; never persist resolved paths.
+    # Store the browser-scoped upload reference without the resolved local path.
     attachments = []
     if body.upload_ids:
         try:

@@ -1,6 +1,10 @@
 # Weave
 
-Weave is a research prototype for multi-agent orchestration in legal and regulatory compliance workflows. It classifies natural-language tasks using the five-dimensional TRIBE taxonomy, selects supported capabilities through a separate router, and coordinates specialised agents to produce evidence-linked, reviewable outputs.
+**Project title:** Development of a Multi-Agent Orchestration System Using Intelligent Task Classification for Legal Compliance SME Workflows
+
+Weave is a Computer Science Final Year Project at Asia Pacific University of Technology & Innovation (APU). The prototype examines how a multi-agent system can classify tasks, select capabilities and produce evidence-linked outputs for human review in legal and regulatory compliance workflows.
+
+[Run Weave](#local-installation) · [Research evaluation](#research-evaluation) · [Datasets and notebooks](docs/research/README.md) · [APU assessment notice](APU-ASSESSMENT.md)
 
 ## Architecture
 
@@ -28,7 +32,7 @@ Use Linux or Ubuntu 24.04 under WSL 2. The application relies on POSIX file perm
 - Internet access for dependencies and live provider requests.
 - Your own DeepSeek API key and, for live research, your own Brave Search API key. Provider usage may incur charges. No credentials are distributed with this project.
 
-### Set up WSL 2 on Windows
+### Set up Windows Subsystem for Linux 2 (WSL 2)
 
 In an administrator PowerShell window, if WSL is not installed:
 
@@ -38,7 +42,7 @@ wsl --install -d Ubuntu-24.04
 
 Restart if prompted, open Ubuntu and create its local user. In Windows PowerShell, run `wsl -l -v` and confirm that Ubuntu shows version 2. If it shows version 1, run `wsl --set-version Ubuntu-24.04 2`, using the exact distribution name shown in the list. Run the installation and service commands below in Ubuntu.
 
-### Linux / WSL prerequisites
+### Linux and WSL 2 prerequisites
 
 On Ubuntu:
 
@@ -50,7 +54,7 @@ node --version
 npm --version
 ```
 
-Install an appropriate Node.js release for Linux if the existing Node version is absent or too old. See https://nodejs.org/en/download for installation options. Do not use the Windows Node installation from inside WSL.
+If you need Node.js, install a supported Linux version inside Ubuntu. [Node.js downloads](https://nodejs.org/en/download)
 
 Clone the repository and run setup from its root.
 
@@ -65,7 +69,7 @@ bash scripts/setup_local.sh
 
 ### Local API and sign-in configuration
 
-The configuration prompt hides what you type. Use your own [DeepSeek API key](https://platform.deepseek.com/) and, for live research, a [Brave Search API key](https://api-dashboard.search.brave.com/). Choose a local application password of at least 16 characters.
+Enter your provider keys at the masked prompt and choose a local application password of at least 16 characters. Live research requires a Brave Search key in addition to the DeepSeek key. [DeepSeek](https://platform.deepseek.com/) · [Brave Search](https://api-dashboard.search.brave.com/)
 
 The launcher stores the API keys and a scrypt hash of the application password in `~/.config/weave-fyp-local/config.env`. It creates the directory with mode `700` and the file with mode `600`, checks ownership and rejects symlinks. The keys are readable by your Ubuntu user. Keep them out of the clone, including `.env.example`, which is a configuration reference.
 
@@ -106,9 +110,9 @@ To check process liveness, use a third terminal:
 .venv/bin/python scripts/local_weave.py check
 ```
 
-A healthy response confirms that the services respond. Live requests also require working API credentials and internet access. Uploaded documents and SQLite databases are stored outside the repository at `~/.local/share/weave-fyp-local/` and persist across restarts.
+The health check confirms that both local services respond. Live requests also require valid API credentials and internet access. Uploaded documents and SQLite databases are stored outside the repository at `~/.local/share/weave-fyp-local/` and persist across restarts.
 
-### Optional one-click startup on Windows
+### Optional Windows launcher
 
 After setup and configuration, create a local Windows file named `Start Weave.cmd` outside the clone. Replace the distribution and clone path with the values from `wsl -l -v` in PowerShell and `pwd` in Ubuntu.
 
@@ -116,7 +120,7 @@ After setup and configuration, create a local Windows file named `Start Weave.cm
 @echo off
 setlocal
 set "DISTRO=Ubuntu-24.04"
-set "CLONE=/home/YOUR_UBUNTU_USER/projects/weave-fyp-release"
+set "CLONE=REPLACE_WITH_UBUNTU_CLONE_PATH"
 
 start "Weave backend" wsl.exe -d "%DISTRO%" --cd "%CLONE%" -- bash -lic ".venv/bin/python scripts/local_weave.py backend"
 start "Weave frontend" wsl.exe -d "%DISTRO%" --cd "%CLONE%" -- bash -lic ".venv/bin/python scripts/local_weave.py frontend"
@@ -132,7 +136,9 @@ Double-click the file when Weave is stopped. It opens the browser after the fron
 
 ## Example workflows
 
-1. Sign in and submit: `Draft a short internal update explaining that the compliance checklist is ready for review, using only the information in this request.`
+1. Sign in and submit the example request below.
+
+   > Draft a short internal update explaining that the compliance checklist is ready for review, using only the information in this request.
 2. Upload a small non-sensitive synthetic document, preview it, and submit a task requesting analysis of that attached document.
 3. With Brave Search configured, ask for official public information on a narrow regulatory topic, then inspect retrieved sources.
 4. For the full demonstration, select non-sensitive relevant regulatory documents and ask:
@@ -149,18 +155,18 @@ TRIBE covers Trigger, Recurrence, Information Dependency, Beneficiary and Execut
 | --- | ---: |
 | Multinomial Naive Bayes | 0.259 |
 | Logistic Regression | 0.429 |
-| Linear SVM | 0.382 |
+| Linear support vector machine (SVM) | 0.382 |
 | DeepSeek | 0.788 |
 
 DeepSeek's exact five-dimension agreement was 13/40 (32.5%). On a separate frozen 40-task routing benchmark, v0.2.1 achieved 6/40, v0.3 10/40, and v0.4 31/40 (77.5%), with v0.4 micro-F1 of 0.919. On the supplementary 45-task professional-domain set, v0.4 achieved 18/45 (40.0%) exact-route agreement and micro-F1 of 0.845. These distinct benchmarks must not be pooled. References were not independently expert-validated. The professional-domain result highlights remaining capability omissions and limited generalisation.
 
-The supplementary Trigger reliability assessment found 32/45 independent agreements (71.1%) and Cohen's Kappa of 0.474. This is an annotation reliability estimate on a different task collection, not proof of an improvement caused by a revised rubric.
+The supplementary Trigger reliability assessment found 32/45 independent agreements (71.1%) and Cohen's kappa of 0.474. This estimate applies to the original paired ratings on a separate task collection.
 
-The published notebooks contain the original code cells and saved outputs. Re-executing them requires restricted research inputs. See the aggregate results, provenance and access terms in the [saved research evidence](docs/research/README.md).
+The research guide explains which notebook sections can be rerun from the public files and how authorised APU academic assessors may request the complete evidence. It also lists the released datasets and their sources. [Research guide](docs/research/README.md)
 
 ## Verify the installation
 
-Run these checks after setup from the clone root. The frontend HTTP tests start loopback services and use a deterministic workflow fixture. The test suite does not use live provider credits.
+Run these checks after setup from the clone root. The frontend HTTP tests use loopback services and a deterministic workflow fixture. These checks run without live provider requests.
 
 ```bash
 (cd backend && ../.venv/bin/python -m pytest -m 'not protected_benchmark' -q)
@@ -174,7 +180,7 @@ Run these checks after setup from the clone root. The frontend HTTP tests start 
 - For an occupied port, run `ss -ltnp '( sport = :3000 or sport = :8002 )'` in Ubuntu. To check Windows listeners, run `Get-NetTCPConnection -State Listen -LocalPort 3000,8002` in PowerShell. If an earlier Weave instance owns the port, stop it with Ctrl+C in its service terminal. If another app owns the port, arrange to free the port before using the documented launcher.
 - If the health check passes but a workflow fails, inspect the stage diagnostics and check the provider key and internet access. Restart the backend after correcting a key. Keep the private configuration file and credentials out of support requests.
 
-## Limitations and responsible use
+## Limitations
 
 AI reasoning can be incomplete, source retrieval can miss relevant material, and generated drafts can contain factual or legal errors. Live model responses and retrieval results can vary. Verify regulatory findings against the cited primary sources and obtain qualified legal review before relying on the output.
 
@@ -182,4 +188,4 @@ Weave is designed for local research use and supports analysis and drafting for 
 
 ## Licensing
 
-The project source is available for academic assessment. No general code license is granted. Third-party dependencies and research sources retain their own terms. See the [research source terms and access notes](docs/research/README.md#source-terms-and-access) for the scope of the published evidence.
+The Weave source is available for academic assessment. Third-party dependencies and research data retain their own licences and attribution requirements. [APU assessment notice](APU-ASSESSMENT.md) · [Source attribution and terms](docs/research/DATA-SOURCES.md)

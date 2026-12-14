@@ -1,0 +1,12 @@
+{
+  "status": "partial",
+  "root_tests_passed": 18,
+  "observer_tests_passed": 2,
+  "p3_complete": false,
+  "backend_tests": {
+    "passed": 662
+  },
+  "frontend_tests": {
+    "passed": 49
+  }
+}

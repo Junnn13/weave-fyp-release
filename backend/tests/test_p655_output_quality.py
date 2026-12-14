@@ -1,4 +1,4 @@
-"""P6.5.5 reader-first exports, warning consolidation and request checks."""
+"""Tests for exports, warning consolidation and request checks."""
 import io
 import json
 import re

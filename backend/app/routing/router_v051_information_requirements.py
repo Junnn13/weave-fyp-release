@@ -1,4 +1,4 @@
-"""One experimental v0.5.1 revision; only Research and output instructions change."""
+"""Experimental v0.5.1 router for research source requirements."""
 from __future__ import annotations
 
 import hashlib

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "root_tests_passed": 18,
+  "observer_tests_passed": 2,
+  "backend_tests": {
+    "passed": 646
+  },
+  "frontend_tests": {
+    "passed": 49
+  }
+}

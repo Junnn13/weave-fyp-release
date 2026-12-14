@@ -31,7 +31,6 @@ backend/.local-tasks/
 # Private protected-tunnel runtime, binary, cookies and demo database
 .local-cloudflare-p41/
 
-# Merge with the candidate's existing ignore rules.
 .env
 .env.*
 !.env.example

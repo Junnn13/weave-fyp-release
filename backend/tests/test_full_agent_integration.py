@@ -1,4 +1,4 @@
-"""P3 deterministic fault injection. These tests are NOT live-provider evidence."""
+"""Integration tests with deterministic provider faults."""
 from __future__ import annotations
 import json
 import os

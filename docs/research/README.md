@@ -1,8 +1,72 @@
-# Saved research evidence
+# Weave research evidence
 
-This collection contains aggregate results, figures and notebooks from the Weave evaluation. Open the notebooks in a Jupyter-compatible viewer to inspect the code and saved outputs. Re-execution requires restricted research inputs, and live provider responses may differ from the recorded results.
+The Weave study evaluates task classification, capability routing and multi-agent execution. Start with the benchmark table for results, the data index for the published records, or the notebook index to inspect the analysis. [Public datasets](datasets/README.md) · [Source attribution and licences](DATA-SOURCES.md) · [APU assessment access](../../APU-ASSESSMENT.md)
 
-The [evidence inventory](inventory.json) records each artifact's original research path and SHA-256 checksum. Run the following command from the repository root to verify the files.
+## Datasets and evaluations
+
+TRIBE stands for Trigger, Recurrence, Information Dependency, Beneficiary and Execution Complexity. The study began with 194 tasks, split into 154 development tasks and 40 historical diagnostic tasks. The structured development dataset (v2) and its natural-language version (v2b) each contain the same 264 tasks. The complete research collections are retained separately and may be requested by authorised APU academic assessors, subject to applicable source licences and confidentiality requirements.
+
+### Dataset inventory
+
+| Dataset | Full study | Public release |
+| --- | ---: | --- |
+| Original labelled dataset | 194 tasks | 157 tasks |
+| Structured development dataset (v2) | 264 tasks | 89 tasks |
+| Naturalised development dataset (v2b) | 264 tasks | 89 tasks |
+| Final TRIBE classification benchmark | 40 tasks | 40 tasks |
+| Frozen routing benchmark | 40 tasks | Pseudonymised route records |
+| Professional-domain evaluation | 45 tasks | Aggregate results |
+| Supplementary Trigger annotation study | 45 rating pairs | Pooled agreement matrix |
+
+See the [public dataset index](datasets/README.md) for individual files.
+
+### Evaluation evidence
+
+| Collection | Public evidence |
+| --- | --- |
+| Original and development datasets | [Collection counts](tables/C4-D01.csv), [source families](tables/C4-D03.csv), [development cross-validation](tables/C4-M02.csv) |
+| Historical diagnostic split (40 tasks) | [Classification results](tables/C5-M01.csv), [routing baselines](tables/C5-B01.csv) |
+| Final TRIBE classification benchmark (40 tasks) | [Labelled dataset](datasets/final-tribe-40.csv), [model comparison](final-classification.csv), [classical results by dimension](tables/C5-M03.csv) |
+| Frozen capability-routing benchmark (40 tasks) | [Router comparison](tables/C5-R01.csv), [results by agent](tables/C5-R03.csv) |
+| Professional-domain routing evaluation (45 tasks) | [Results by role](tables/C5-Q01.csv), [results by agent](tables/C5-Q03.csv), [post-hoc experiment](tables/C5-F01.csv) |
+| Independent Trigger ratings (45 pairs) | [Agreement scores](tables/C5-K01.csv), [pooled confusion matrix](datasets/trigger-confusion-matrix.csv) |
+| Router refinement study (105 development tasks) | [Development comparison](tables/C5-F03.csv) |
+
+The final TRIBE set has 20 OfficeBench and 20 WindowsAgentArena tasks. The SHA-256 checksum of the archival CSV is `b3fe038e0562687acf21bbe08e57b6ec9053b3daca876e3f8f562bd3b3829f8a`. The public export retains the evaluated prompts and labels, links to the verified source revisions and omits the duplicated upstream instructions.
+
+The frozen routing benchmark has five tasks in each of eight reference routes. Its references include researcher judgments and lack independent expert validation. The professional-domain references were proposed with AI assistance and reviewed by the researcher. The Trigger study measures agreement between two annotators on a separate collection. Each evaluation uses a separate population and reference standard.
+
+The application displays a [fixed evaluation summary](../../backend/app/evaluation/evidence/research_evaluation_v1.json). Paths in that summary identify files in the full study archive.
+
+## Notebooks
+
+| Notebook | Replay inputs |
+| --- | --- |
+| [01 · Data collection and composition](notebooks/01_data_collection_and_composition.ipynb) | Assessor copy |
+| [02 · Preprocessing and TRIBE distributions](notebooks/02_preprocessing_and_tribe_distributions.ipynb) | Assessor copy |
+| [03 · Exploratory data analysis](notebooks/03_exploratory_data_analysis.ipynb) | Assessor copy |
+| [04 · Inter-rater reliability](notebooks/04_inter_rater_reliability.ipynb) | Public pooled counts or assessor rating pairs |
+| [05 · TF–IDF and logistic regression](notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb) | Public final benchmark results and development cross-validation. Historical recomputation requires the assessor copy. |
+| [06 · Keyword and routing baselines](notebooks/06_keyword_and_routing_baselines.ipynb) | Assessor copy |
+| [07 · Frozen Router v0.4 benchmark](notebooks/07_frozen_router_v04_benchmark.ipynb) | Public pseudonymised routes or assessor copy |
+| [08 · Professional-domain routing](notebooks/08_professional_domain_routing_evaluation.ipynb) | Assessor copy |
+| [09 · Router refinement comparisons](notebooks/09_router_refinement_comparisons.ipynb) | Assessor copy |
+| [10 · Agent integration and reliability](notebooks/10_agent_integration_and_reliability.ipynb) | Public integration evidence or assessor copy |
+
+Each notebook includes saved outputs from the study. The replay uses saved labels, predictions and test records. It runs offline without retraining models or calling providers. Notebook 05 includes the classifier implementation for inspection. [Implementation screenshot](code_screenshots/SC-05-01.png)
+
+From the repository root, use Python 3.12 to install the notebook dependencies and launch JupyterLab.
+
+```bash
+python3.12 -m pip install -r docs/research/notebook-requirements.txt
+python3.12 -m jupyterlab docs/research/notebooks
+```
+
+Use a fresh kernel for each notebook. After access has been authorised and the inputs have been supplied, extract the assessor bundle outside the public clone to run analyses that require restricted inputs. Set the `WEAVE_ASSESSMENT_BUNDLE` environment variable to that directory before starting JupyterLab. Replayed plots and tables are written to a temporary directory. [Replay input manifest](source_manifest.json)
+
+## Verify the evidence files
+
+From the repository root, compare the published files with the SHA-256 checksums in the [evidence inventory](inventory.json).
 
 ```bash
 python3 - <<'PY'
@@ -16,38 +80,3 @@ for filename, record in loads((root / "inventory.json").read_text()).items():
 print("Saved research files verified.")
 PY
 ```
-
-## Collection boundaries
-
-| Collection | Evidence |
-| --- | --- |
-| Original 194 records, v1 development 154, historical diagnostic 40, later v2 and v2b development 264 each | [Collection counts](tables/C4-D01.csv), [source-family counts](tables/C4-D03.csv), [development cross-validation](tables/C4-M02.csv), [historical classification](tables/C5-M01.csv), [historical routing baselines](tables/C5-B01.csv) |
-| Later locked 40-task TRIBE classification benchmark | [Saved comparison](final-classification.csv), [classical per-dimension results](tables/C5-M03.csv), [implementation notebook](notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb) and [implementation screenshot](code_screenshots/SC-05-01.png) |
-| Separate frozen 40-task capability routing benchmark | [Condition comparison](tables/C5-R01.csv), [per-agent metrics](tables/C5-R03.csv), [routing notebook](notebooks/07_frozen_router_v04_benchmark.ipynb) |
-| Supplementary 45-task professional-domain evaluation | [Aggregate by role](tables/C5-Q01.csv), [per-agent metrics](tables/C5-Q03.csv), [professional-domain notebook](notebooks/08_professional_domain_routing_evaluation.ipynb), [post-hoc comparison](tables/C5-F01.csv) |
-| Supplementary independent Trigger ratings (45 pairs) | [Aggregate agreement](tables/C5-K01.csv), [confusion matrix](figures/C5-K02.png), [reliability notebook](notebooks/04_inter_rater_reliability.ipynb) |
-| Router refinement development comparison | [Saved 105-row development comparison](tables/C5-F03.csv) |
-
-The final TRIBE set used 20 OfficeBench and 20 WindowsAgentArena tasks. Its recorded dataset digest is `b3fe038e0562687acf21bbe08e57b6ec9053b3daca876e3f8f562bd3b3829f8a`. The frozen routing set is separately stratified across eight reference routes, with five tasks per route. The routing references include researcher judgments and are not independently expert-validated. The Trigger result represents agreement between two annotators on another collection. These populations and metrics should be reported separately.
-
-The application's [research summary](../../backend/app/evaluation/evidence/research_evaluation_v1.json) cites paths in the full study record. The table links the corresponding public evidence.
-
-## Source terms and access
-
-This repository provides project-authored aggregates and links to upstream sources. Redistribution of individual records depends on the source revision, license scope, attribution requirements, adaptation provenance and professional confidentiality. Six record-level provenance mappings remain unresolved. Contact the project maintainer to request assessment access to the restricted study record and source register. Each upstream source is available under its own terms.
-
-| Source family | Terms and access |
-| --- | --- |
-| Reddit | The public user agreement describes contributors' ownership and Reddit's license. Individual posts and extracted or adapted rows are withheld. [Reddit User Agreement](https://redditinc.com/policies/user-agreement) |
-| AutomationBench | Zapier-authored materials are MIT-licensed with scope exclusions for represented third-party schemas. Task rows are withheld in this release. [AutomationBench license](https://github.com/zapier/AutomationBench/blob/main/LICENSE) |
-| O*NET | O*NET OnLine and the database describe CC BY 4.0 coverage with exceptions and attribution conditions. Adapted records are withheld. [O*NET OnLine license](https://www.onetonline.org/help/license) |
-| Harvey Legal Agent Benchmark | The repository license is MIT. Task and document rights must be checked at the source revision. No documents, rubrics or adapted task rows are distributed here. [Harvey LAB license](https://github.com/harveyai/harvey-labs/blob/main/LICENSE) |
-| FORTE | The repository license is MIT. Task environment documents may carry separate terms. Record-level redistribution permission for this release is unconfirmed. [FORTE repository](https://github.com/AGI-Eval-Official/FORTE) |
-| CRMArena-Pro | Use the Salesforce dataset listing to obtain the upstream records under its terms. The Weave adaptations and Salesforce rows are withheld. [Salesforce dataset](https://huggingface.co/datasets/Salesforce/CRMArenaPro) |
-| WorkArena++ | The repository license is Apache 2.0. ServiceNow instance access and any third-party source material have separate terms. Rows are withheld. [WorkArena license](https://github.com/ServiceNow/WorkArena/blob/main/LICENSE) |
-| TheAgentCompany | The benchmark repository uses the MIT license. Task records, separate environment backups and third-party artifacts are withheld. [TheAgentCompany repository](https://github.com/TheAgentCompany/TheAgentCompany) |
-| OfficeBench | The repository license is Apache 2.0. Obtain upstream materials directly and check record-level terms. The final TRIBE benchmark's derived records are withheld. [OfficeBench repository](https://github.com/zlwang-cs/OfficeBench) |
-| WindowsAgentArena | The benchmark repository uses the MIT license. The final TRIBE records are withheld. Microsoft software and separately linked content have their own terms. [WindowsAgentArena license](https://github.com/microsoft/WindowsAgentArena/blob/main/LICENSE) |
-| Professional records and Trigger labels | The release carries aggregates only. Task wording, client information, individual ratings, adjudications, workbooks, and record-level predictions remain in the restricted study record. |
-
-The public evidence excludes restricted benchmark records and underlying source documents. See the [project licensing statement](../../README.md#licensing).

@@ -1,4 +1,4 @@
-"""Synthetic late-section and truthful page regressions. No providers."""
+"""Tests for late document sections and accurate page references using synthetic inputs."""
 from io import BytesIO
 import json
 from pathlib import Path

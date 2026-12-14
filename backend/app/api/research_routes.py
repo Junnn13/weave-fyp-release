@@ -1,4 +1,4 @@
-"""Read-only research evaluation evidence for the P6.2/P6.3 workspace."""
+"""Read-only research evaluation evidence for the application workspace."""
 from __future__ import annotations
 
 import json

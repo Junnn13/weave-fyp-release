@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "name": "research",
+      "actual_route": [
+        "research"
+      ],
+      "orchestration_status": "success",
+      "history_status": "completed"
+    },
+    {
+      "name": "research_drafting",
+      "actual_route": [
+        "research",
+        "drafting"
+      ],
+      "orchestration_status": "success",
+      "history_status": "needs_review"
+    },
+    {
+      "name": "document_research",
+      "actual_route": [
+        "document",
+        "research"
+      ],
+      "orchestration_status": "error",
+      "history_status": "failed"
+    },
+    {
+      "name": "document_drafting",
+      "actual_route": [
+        "document",
+        "drafting"
+      ],
+      "orchestration_status": "success",
+      "history_status": "needs_review"
+    },
+    {
+      "name": "three_agent",
+      "actual_route": [
+        "document",
+        "research",
+        "drafting"
+      ],
+      "orchestration_status": "error",
+      "history_status": "failed"
+    }
+  ]
+}

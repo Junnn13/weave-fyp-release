@@ -103,9 +103,7 @@ export function TaskComposer({ pending, connection, onSubmit, initialSelection =
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (uploadLock.current) return;
-    // The raw JSON editor is intentionally removed from the UI. Structured
-    // inputs remain part of the TaskRequest contract and buildTaskRequest;
-    // the composer submits an empty object unless a future UI reintroduces it.
+    // The composer supplies no inline structured data. Attachments are passed separately.
     const validation = validateInputs(taskText, "{}");
     if (!validation.inputs) { setError(validation.error ?? "Check the request fields."); return; }
     setError(null);

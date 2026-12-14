@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "backend_tests": {
+    "passed": 635
+  },
+  "frontend_tests": {
+    "passed": 42
+  }
+}

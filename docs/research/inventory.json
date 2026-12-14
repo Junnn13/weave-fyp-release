@@ -96,23 +96,165 @@
     "saved_source": "docs/fyp_evidence_package/code_screenshots/SC-05-01.png"
   },
   "notebooks/04_inter_rater_reliability.ipynb": {
-    "sha256": "a166605f08ce314ada1746ef16c8e3a5f2b055eb5ceaebebf513627cfcf709b8",
-    "saved_source": "docs/fyp_notebooks/04_inter_rater_reliability.ipynb"
+    "sha256": "9f5214ce666413f87e0a438454fdd645ff0bd55848a9640d9e6bd238fe405393",
+    "saved_source": "docs/fyp_notebooks/04_inter_rater_reliability.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
   },
   "notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb": {
-    "sha256": "eb9124c9b931d1354065329b9c71892ff3cce771435181adbdbb0e534de720fb",
-    "saved_source": "docs/fyp_notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb"
+    "sha256": "e7d14d1aaf203cbfc4fae28bbe54443e3315d6d30fcef534631967b51eb81910",
+    "saved_source": "docs/fyp_notebooks/05_tf_idf_and_logistic_regression_experiments_code_cell.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text. Classifier source is shown as Markdown."
   },
   "notebooks/07_frozen_router_v04_benchmark.ipynb": {
-    "sha256": "ba4689eb5e8977156856f055348488b89c2fb49731fbca4613fb1473ed39b70c",
-    "saved_source": "docs/fyp_notebooks/07_frozen_router_v04_benchmark.ipynb"
+    "sha256": "c9f9a2e1002a942cb56778dd72cca84c884f99144e2e9e0e114b154eca6ef156",
+    "saved_source": "docs/fyp_notebooks/07_frozen_router_v04_benchmark.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text. The schema diagnostic was omitted."
   },
   "notebooks/08_professional_domain_routing_evaluation.ipynb": {
-    "sha256": "bfdc346117b9de23fee159ac9eea48c91b3f5752e4d45067140d894d3dd76afa",
-    "saved_source": "docs/fyp_notebooks/08_professional_domain_routing_evaluation.ipynb"
+    "sha256": "6bfb7725957996ce2e8f375e0f517953729db35d3cd63c46f7e971f098e69a46",
+    "saved_source": "docs/fyp_notebooks/08_professional_domain_routing_evaluation.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
   },
   "final-classification.csv": {
     "sha256": "16813d11b948677e4dccb3af4f6ea47ea8d800b2fdd66fdf9d2a6e32b8a9df4e",
     "saved_source": "docs/evaluation/phase5_final_tribe_evaluation.md (Final comparison table; released CSV transcription)"
+  },
+  "DATA-SOURCES.md": {
+    "sha256": "4987ecd035884a1efa06e214fef56d6edc1287f095a9f4d2197418f909522db5"
+  },
+  "datasets/README.md": {
+    "sha256": "df709d72b3824717f4358e895d7ca430c1e0a73601dcc9c7e9fc2f4766ce550c"
+  },
+  "datasets/automationbench-v1.csv": {
+    "sha256": "1ca334245eb983d4416b50c3caf258092049780d1e558d006551fdefd35b9128"
+  },
+  "datasets/final-tribe-40.csv": {
+    "sha256": "0802a7541c074162f92b1cc0b5a80b24d4d7132de9f4d81a63fc0f8cef578558"
+  },
+  "datasets/forte-v2.csv": {
+    "sha256": "ba05f95fd0a844a35799afac7be27f5033ead0a5826559cd4072f3f239563cd6"
+  },
+  "datasets/forte-v2b.csv": {
+    "sha256": "5dcf84951f83293ed0c8cd3889d9af28a3297fb7cf9f8c1e834064d6703930b7"
+  },
+  "datasets/harvey-v2.csv": {
+    "sha256": "d7ccca4beffbabd6dee0ab7074f85af1d9b41244f4c26bfb8291d2c92b454cc5"
+  },
+  "datasets/harvey-v2b.csv": {
+    "sha256": "69c7427d8f83bbc4a785f4ba8e655465294a6725a4dcf04ed4939971a9cb304b"
+  },
+  "datasets/onet-v2.csv": {
+    "sha256": "1cbe8d082e37d338844dcadd1bf8ddc4e4ea4d9f6993069f62c6194fcdb487e8"
+  },
+  "datasets/onet-v2b.csv": {
+    "sha256": "6e29ca62fe011a25bf8949b28d696bee1d6647a9cde24f7634e3e74626ff3b16"
+  },
+  "datasets/trigger-confusion-matrix.csv": {
+    "sha256": "9da73c44d1814f4b4a919fb258a5d41eb3f25e6952b2eb1f03fbdd11fb1eff52"
+  },
+  "licenses/AutomationBench.txt": {
+    "sha256": "c6f9d87aff6d627d5cd78cb09364dafed7d6f1c4bb7a91183d57377157e96ba4"
+  },
+  "licenses/FORTE.txt": {
+    "sha256": "0746b4b0c31d032479c7fdf1aa17566eb1978392126bcde26eefcfceb6893f9c"
+  },
+  "licenses/Harvey.txt": {
+    "sha256": "f92627d2ebe80fc0add3b171b2d7eee5e28a98dd0d0a4a5ee5829314243bb3b9"
+  },
+  "licenses/OfficeBench.txt": {
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "licenses/WindowsAgentArena.txt": {
+    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+  },
+  "notebook-requirements.txt": {
+    "sha256": "f1ea00c48bd6b19097b61317b36093d2b71ec51f89fdd64cee69783fc5243fbe"
+  },
+  "notebooks/01_data_collection_and_composition.ipynb": {
+    "sha256": "51504d74a5915c9b2c2e5d56f3177bfed5079de19394599e5fbc5a439438a195",
+    "saved_source": "docs/fyp_notebooks/01_data_collection_and_composition.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
+  },
+  "notebooks/02_preprocessing_and_tribe_distributions.ipynb": {
+    "sha256": "5022195dd905f0f889ec1a3fe4b97016886c5feaa7ec2f714fdef9b862fbd9e3",
+    "saved_source": "docs/fyp_notebooks/02_preprocessing_and_tribe_distributions.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
+  },
+  "notebooks/03_exploratory_data_analysis.ipynb": {
+    "sha256": "29f219010e17fcc8722e25b8cd756b9dd25c132b28282be96fdcd45d17cefc53",
+    "saved_source": "docs/fyp_notebooks/03_exploratory_data_analysis.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
+  },
+  "notebooks/06_keyword_and_routing_baselines.ipynb": {
+    "sha256": "5bea39f11711a5693275872654b7554e7e14d5741ce84c6e66e10761e861f3da",
+    "saved_source": "docs/fyp_notebooks/06_keyword_and_routing_baselines.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
+  },
+  "notebooks/09_router_refinement_comparisons.ipynb": {
+    "sha256": "f8fb89729223a0f2db19b0b24466447d06d99a04e73780eaa12077820b0682d5",
+    "saved_source": "docs/fyp_notebooks/09_router_refinement_comparisons.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text."
+  },
+  "notebooks/10_agent_integration_and_reliability.ipynb": {
+    "sha256": "75e7a608aa8474eed3b2ac0afb2bd07fc8860258e695f70321a7a1ca1fa8e168",
+    "saved_source": "docs/fyp_notebooks/10_agent_integration_and_reliability.ipynb",
+    "publication_changes": "Public replay support and edited explanatory text. Attempt identifiers use publication-only aliases."
+  },
+  "notebooks/evidence_helpers.py": {
+    "sha256": "a364271b469fd166384ced3c0041a20835db874fbf9a4f5d79bce43ad91f04c3"
+  },
+  "source_manifest.json": {
+    "sha256": "a71c8dd298ff698ad183eeef60f194b0bb375f81ecb5c57905269dd7da8ec0ea"
+  },
+  "sources/data/evaluation/router_v04_final/results/router_v021_final_predictions.csv": {
+    "sha256": "db4017775917076e7e94e69e28462c54cde54920b22f88aff430e18a5f3e39fb"
+  },
+  "sources/data/evaluation/router_v04_final/results/router_v03_final_predictions.csv": {
+    "sha256": "15524c1beed5db31ed3a57e1db7b864b6cd33b328d4cc41a8900b69acb5e2f1c"
+  },
+  "sources/data/evaluation/router_v04_final/results/router_v04_final_metrics.json": {
+    "sha256": "c7d5b7ab4bbe85b413052cbf20e26a0ae7d76c7fccf184a4ca809c05b9f09c07"
+  },
+  "sources/data/evaluation/router_v04_final/results/router_v04_final_predictions.jsonl": {
+    "sha256": "b9922c5797b7cdd4f472eab8ee23ce05753ec1f7021dfd1c773b837e566461c9"
+  },
+  "sources/data/evaluation/router_v04_final/router_v04_final_benchmark_v1.csv": {
+    "sha256": "20f1cd8e30a706dc79673000db992065ed50b8aeff99bb46d39e110e0f78ca7c"
+  },
+  "sources/docs/evaluation/trigger_reliability_45/reliability_metrics.json": {
+    "sha256": "12444dc7e6200a92ea10995fb5ff8220158b11c8cc370966a65a6a00b68d5133"
+  },
+  "sources/docs/implementation/document_upload/verification.json": {
+    "sha256": "19ec5cc74069ebf502d157777522686415409372c289cefa838de600b32f778a"
+  },
+  "sources/docs/implementation/full_agent_integration/final_matrix/summary.json": {
+    "sha256": "22acacfc4f77a32e7515330c921ec50b7023da57747eaa0f47ab8eb0247fd552"
+  },
+  "sources/docs/implementation/full_agent_integration/verification.json": {
+    "sha256": "2916dcf0cf0a8172396670a63e52920fb8eedfa5c3476155bb92a9ad1d059d1f"
+  },
+  "sources/docs/implementation/operational_dashboard/verification.json": {
+    "sha256": "add6b2073813f35928f5a3d5750830ceeed080693fe3ce350fe3f54df7cc6c0c"
+  },
+  "sources/docs/implementation/research_reliability_p31/live_attempt_matrix.csv": {
+    "sha256": "2dac78cb9041d688534bd56bc4f957bd04f0dfea31a500be513837ea3ba72c41"
+  },
+  "sources/docs/implementation/research_reliability_p31/live_consistency_summary.json": {
+    "sha256": "eba6812acf6cb46480326212b388bf80ef2613b545c89a5f78f0280057dd8b5e"
+  },
+  "sources/docs/implementation/research_reliability_p31/verification.json": {
+    "sha256": "06edde09187d0d616c120a65506298f8123de54182530c41d58e3060dc3a939c"
+  },
+  "sources/outputs/evaluation/dataset_v2_classical_model_cv.csv": {
+    "sha256": "6993a39b91a5f23d8dc559ba5b342a2a8cbbdfe2fb82ed88b4b2b175566940f7"
+  },
+  "sources/outputs/evaluation/phase4_v2b_development_cv.csv": {
+    "sha256": "66886f34561b613dd96097c82714ec9f575398a5d2b32dab7d3a089d3a91409c"
+  },
+  "sources/outputs/evaluation/phase5_final_classical_metrics.json": {
+    "sha256": "6f1d32d961c1ccbf55f946a09131f1da64da3cf441c94c58a92ea40128f53af6"
+  },
+  "sources/outputs/evaluation/phase5_final_classical_predictions.csv": {
+    "sha256": "13b510df56b13add666426246499d811e5ff00dc6cd16c4ade6f750680b577fb"
   }
 }

@@ -1,4 +1,4 @@
-"""P6.5.2 Research output-capacity and structured-response regressions."""
+"""Tests for Research response limits and structured output."""
 from __future__ import annotations
 
 import json
@@ -76,7 +76,6 @@ def test_research_budgets_are_stage_specific_and_retry_is_higher() -> None:
     assert DEFAULT_RESEARCH_MAX_OUTPUT_TOKENS == 1_500
     assert DEFAULT_RESEARCH_REASONING_MAX_OUTPUT_TOKENS == 6_000
     assert RESEARCH_TRUNCATION_RETRY_MAX_OUTPUT_TOKENS == 8_000
-    # P6.5 fixes remain untouched by this milestone.
     assert DEFAULT_REASONING_MAX_OUTPUT_TOKENS == 6_000
     assert DEFAULT_DRAFTING_MAX_OUTPUT_TOKENS == 6_000
 

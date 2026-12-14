@@ -1,4 +1,4 @@
-"""Real render/parser regressions for downstream artifacts; no provider calls."""
+"""Tests for rendering and parsing exports without provider calls."""
 import importlib.util
 import io
 import json

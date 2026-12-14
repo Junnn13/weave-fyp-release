@@ -1,0 +1,10 @@
+annotator_a,annotator_b,count
+External,External,20
+External,Internal,7
+External,Unclear / insufficient context,2
+Internal,External,2
+Internal,Internal,11
+Internal,Unclear / insufficient context,2
+Unclear / insufficient context,External,0
+Unclear / insufficient context,Internal,0
+Unclear / insufficient context,Unclear / insufficient context,1

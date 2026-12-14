@@ -1,4 +1,4 @@
-"""Bounded, reader-first presentation model from retained agent results."""
+"""Build export content from saved agent results within size limits."""
 from __future__ import annotations
 import json
 import re

@@ -33,7 +33,7 @@ RESEARCH_PROMPT_VERSION = "research-agent-v2-p32-2026-11-13"
 RESEARCH_PROMPT_PATH = (
     Path(__file__).resolve().parents[1] / "prompts" / "research_agent_v1.md"
 )
-# Keep the existing planner prompt and historical v1 artifact unchanged.
+# Planning uses the v1 prompt. Evidence reasoning uses its own contract.
 RESEARCH_PLANNER_SYSTEM_PROMPT = RESEARCH_PROMPT_PATH.read_text(encoding="utf-8")
 RESEARCH_OUTPUT_CONTRACT_PATH = RESEARCH_PROMPT_PATH.with_name("research_output_contract_p31.md")
 RESEARCH_SYSTEM_PROMPT = (

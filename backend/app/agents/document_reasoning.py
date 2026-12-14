@@ -34,11 +34,9 @@ DEFAULT_REASONING_CONTEXT_CHARACTERS = 60_000
 MIN_REASONING_CONTEXT_CHARACTERS = 4_096
 MAX_REASONING_TASK_CHARACTERS = 8_000
 DEFAULT_REASONING_MAX_ATTEMPTS = 2
-# Measured on the P6.1 two-DOCX discrepancy fixture: a complete, schema-valid
-# response used 3,173 completion tokens. The previous 3,000-token ceiling
-# truncated the JSON at 3,000 tokens on both attempts. 6,000 is a bounded
-# ceiling with headroom for compact multi-source comparisons; truncation is
-# still detected and never accepted as a complete answer.
+# A complete two-document comparison used 3,173 completion tokens. The
+# 6,000-token limit allows room for similar comparisons. Response validation
+# rejects truncated output.
 DEFAULT_REASONING_MAX_OUTPUT_TOKENS = 6_000
 
 COMPACT_RETRY_INSTRUCTION = (

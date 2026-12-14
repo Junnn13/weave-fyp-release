@@ -1,0 +1,76 @@
+{
+  "models": {
+    "multinomial_naive_bayes": {
+      "dimensions": {
+        "Trigger": {
+          "accuracy": 0.5,
+          "macro_f1": 0.45054945054945056
+        },
+        "Recurrence": {
+          "accuracy": 0.5,
+          "macro_f1": 0.22598870056497175
+        },
+        "Information_Dependency": {
+          "accuracy": 0.675,
+          "macro_f1": 0.26865671641791045
+        },
+        "Beneficiary": {
+          "accuracy": 0.6,
+          "macro_f1": 0.25
+        },
+        "Execution_Complexity": {
+          "accuracy": 0.175,
+          "macro_f1": 0.09929078014184396
+        }
+      }
+    },
+    "logistic_regression": {
+      "dimensions": {
+        "Trigger": {
+          "accuracy": 0.525,
+          "macro_f1": 0.4861392832995267
+        },
+        "Recurrence": {
+          "accuracy": 0.425,
+          "macro_f1": 0.32249322493224936
+        },
+        "Information_Dependency": {
+          "accuracy": 0.65,
+          "macro_f1": 0.3888888888888889
+        },
+        "Beneficiary": {
+          "accuracy": 0.675,
+          "macro_f1": 0.5662337662337662
+        },
+        "Execution_Complexity": {
+          "accuracy": 0.575,
+          "macro_f1": 0.3806146572104019
+        }
+      }
+    },
+    "linear_svm": {
+      "dimensions": {
+        "Trigger": {
+          "accuracy": 0.55,
+          "macro_f1": 0.5054945054945055
+        },
+        "Recurrence": {
+          "accuracy": 0.4,
+          "macro_f1": 0.2933057280883368
+        },
+        "Information_Dependency": {
+          "accuracy": 0.625,
+          "macro_f1": 0.3466042154566744
+        },
+        "Beneficiary": {
+          "accuracy": 0.625,
+          "macro_f1": 0.45074224021592446
+        },
+        "Execution_Complexity": {
+          "accuracy": 0.425,
+          "macro_f1": 0.31153641679957467
+        }
+      }
+    }
+  }
+}

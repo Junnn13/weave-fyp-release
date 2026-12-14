@@ -1,0 +1,12 @@
+{
+  "workflows": {
+    "A": {
+      "attempts": 3,
+      "successful": 3
+    },
+    "B": {
+      "attempts": 3,
+      "successful": 3
+    }
+  }
+}

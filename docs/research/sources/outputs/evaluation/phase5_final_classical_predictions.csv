@@ -1,0 +1,121 @@
+benchmark_id,model,expected_Trigger,predicted_Trigger,expected_Recurrence,predicted_Recurrence,expected_Information_Dependency,predicted_Information_Dependency,expected_Beneficiary,predicted_Beneficiary,expected_Execution_Complexity,predicted_Execution_Complexity
+F001,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F002,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F003,multinomial_naive_bayes,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F004,multinomial_naive_bayes,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F005,multinomial_naive_bayes,External,External,Recurring,Ad-hoc recurring,Hybrid,Internal only,Internal,Internal,Conditional,Conditional
+F006,multinomial_naive_bayes,External,External,Recurring,Ad-hoc recurring,Hybrid,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F007,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Conditional
+F008,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Hybrid,Internal,Internal,Conditional,Conditional
+F009,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Hybrid,Internal,Internal,Sequential,Conditional
+F010,multinomial_naive_bayes,External,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F011,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Conditional,Conditional
+F012,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F013,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F014,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F015,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F016,multinomial_naive_bayes,External,External,One-time,Ad-hoc recurring,Internal only,Hybrid,Client-facing,Internal,Sequential,Conditional
+F017,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Conditional
+F018,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F019,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Hybrid,Internal only,Regulatory-facing,Internal,Conditional,Conditional
+F020,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Hybrid,Internal only,Regulatory-facing,Internal,Conditional,Conditional
+F021,multinomial_naive_bayes,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F022,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F023,multinomial_naive_bayes,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F024,multinomial_naive_bayes,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F025,multinomial_naive_bayes,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F026,multinomial_naive_bayes,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Internal,Atomic,Conditional
+F027,multinomial_naive_bayes,Internal,External,One-time,Ad-hoc recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Conditional
+F028,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F029,multinomial_naive_bayes,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F030,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F031,multinomial_naive_bayes,Internal,Internal,Recurring,One-time,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F032,multinomial_naive_bayes,Internal,External,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F033,multinomial_naive_bayes,Internal,External,One-time,Ad-hoc recurring,Hybrid,Internal only,Internal,Internal,Conditional,Conditional
+F034,multinomial_naive_bayes,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F035,multinomial_naive_bayes,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F036,multinomial_naive_bayes,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Conditional
+F037,multinomial_naive_bayes,External,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F038,multinomial_naive_bayes,Internal,External,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F039,multinomial_naive_bayes,Internal,Internal,One-time,Ad-hoc recurring,External only,Internal only,Internal,Internal,Sequential,Conditional
+F040,multinomial_naive_bayes,External,Internal,One-time,Ad-hoc recurring,External only,Internal only,Client-facing,Internal,Conditional,Conditional
+F001,logistic_regression,Internal,Internal,One-time,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F002,logistic_regression,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Sequential,Conditional
+F003,logistic_regression,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F004,logistic_regression,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F005,logistic_regression,External,External,Recurring,Ad-hoc recurring,Hybrid,Hybrid,Internal,Internal,Conditional,Sequential
+F006,logistic_regression,External,External,Recurring,Ad-hoc recurring,Hybrid,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F007,logistic_regression,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Sequential
+F008,logistic_regression,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Conditional,Conditional
+F009,logistic_regression,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Sequential,Sequential
+F010,logistic_regression,External,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Hybrid,Internal,Client-facing,Sequential,Sequential
+F011,logistic_regression,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Internal,Internal,Conditional,Sequential
+F012,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Client-facing,Sequential,Sequential
+F013,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F014,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Client-facing,Sequential,Sequential
+F015,logistic_regression,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F016,logistic_regression,External,External,One-time,Ad-hoc recurring,Internal only,Hybrid,Client-facing,Client-facing,Sequential,Sequential
+F017,logistic_regression,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Sequential
+F018,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F019,logistic_regression,External,Internal,Ad-hoc recurring,One-time,Hybrid,Internal only,Regulatory-facing,Regulatory-facing,Conditional,Conditional
+F020,logistic_regression,External,External,Ad-hoc recurring,One-time,Hybrid,Hybrid,Regulatory-facing,Regulatory-facing,Conditional,Conditional
+F021,logistic_regression,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F022,logistic_regression,Internal,External,One-time,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F023,logistic_regression,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F024,logistic_regression,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F025,logistic_regression,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F026,logistic_regression,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Client-facing,Atomic,Sequential
+F027,logistic_regression,Internal,External,One-time,Ad-hoc recurring,Internal only,Internal only,Client-facing,Client-facing,Sequential,Sequential
+F028,logistic_regression,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F029,logistic_regression,Internal,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F030,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F031,logistic_regression,Internal,Internal,Recurring,One-time,Internal only,Hybrid,Regulatory-facing,Internal,Atomic,Conditional
+F032,logistic_regression,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F033,logistic_regression,Internal,External,One-time,Recurring,Hybrid,Hybrid,Internal,Internal,Conditional,Conditional
+F034,logistic_regression,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F035,logistic_regression,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F036,logistic_regression,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Hybrid,Client-facing,Client-facing,Sequential,Sequential
+F037,logistic_regression,External,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F038,logistic_regression,Internal,External,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F039,logistic_regression,Internal,Internal,One-time,Ad-hoc recurring,External only,Internal only,Internal,Internal,Sequential,Conditional
+F040,logistic_regression,External,Internal,One-time,Recurring,External only,Internal only,Client-facing,Internal,Conditional,Sequential
+F001,linear_svm,Internal,Internal,One-time,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F002,linear_svm,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Sequential,Conditional
+F003,linear_svm,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F004,linear_svm,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F005,linear_svm,External,External,Recurring,Ad-hoc recurring,Hybrid,Hybrid,Internal,Regulatory-facing,Conditional,Sequential
+F006,linear_svm,External,External,Recurring,Ad-hoc recurring,Hybrid,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F007,linear_svm,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Sequential
+F008,linear_svm,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Conditional,Conditional
+F009,linear_svm,Internal,Internal,One-time,Recurring,Internal only,Hybrid,Internal,Internal,Sequential,Conditional
+F010,linear_svm,External,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Hybrid,Internal,Client-facing,Sequential,Sequential
+F011,linear_svm,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Internal,Internal,Conditional,Sequential
+F012,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Client-facing,Sequential,Sequential
+F013,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F014,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F015,linear_svm,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F016,linear_svm,External,External,One-time,Ad-hoc recurring,Internal only,Hybrid,Client-facing,Client-facing,Sequential,Conditional
+F017,linear_svm,External,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Client-facing,Internal,Sequential,Sequential
+F018,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F019,linear_svm,External,Internal,Ad-hoc recurring,One-time,Hybrid,Internal only,Regulatory-facing,Internal,Conditional,Conditional
+F020,linear_svm,External,External,Ad-hoc recurring,One-time,Hybrid,Hybrid,Regulatory-facing,Internal,Conditional,Conditional
+F021,linear_svm,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F022,linear_svm,Internal,Internal,One-time,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F023,linear_svm,Internal,Internal,Recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Sequential,Sequential
+F024,linear_svm,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Sequential,Conditional
+F025,linear_svm,Internal,Internal,Recurring,Recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F026,linear_svm,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Client-facing,Client-facing,Atomic,Conditional
+F027,linear_svm,Internal,External,One-time,Ad-hoc recurring,Internal only,Internal only,Client-facing,Client-facing,Sequential,Sequential
+F028,linear_svm,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F029,linear_svm,Internal,Internal,Ad-hoc recurring,Recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F030,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Regulatory-facing,Internal,Atomic,Conditional
+F031,linear_svm,Internal,Internal,Recurring,One-time,Internal only,Hybrid,Regulatory-facing,Internal,Atomic,Conditional
+F032,linear_svm,Internal,Internal,One-time,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F033,linear_svm,Internal,External,One-time,Recurring,Hybrid,Internal only,Internal,Internal,Conditional,Conditional
+F034,linear_svm,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Internal only,Internal,Internal,Atomic,Conditional
+F035,linear_svm,Internal,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Sequential
+F036,linear_svm,Internal,External,Ad-hoc recurring,Ad-hoc recurring,Internal only,Hybrid,Client-facing,Client-facing,Sequential,Conditional
+F037,linear_svm,External,Internal,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F038,linear_svm,Internal,External,Ad-hoc recurring,Ad-hoc recurring,External only,Internal only,Regulatory-facing,Internal,Sequential,Conditional
+F039,linear_svm,Internal,Internal,One-time,Ad-hoc recurring,External only,Internal only,Internal,Internal,Sequential,Conditional
+F040,linear_svm,External,Internal,One-time,Recurring,External only,Internal only,Client-facing,Internal,Conditional,Conditional

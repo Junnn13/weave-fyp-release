@@ -1,4 +1,4 @@
-"""P6.5.4 regressions: schema repair guidance and traceable routing failures."""
+"""Tests for schema repair guidance and traceable routing failures."""
 from __future__ import annotations
 
 from app.agents.research_reasoning import ResearchModel, _schema_retry_hint

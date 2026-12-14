@@ -1,4 +1,4 @@
-"""P6.2/P6.3 intelligence dashboard, document library and research evidence."""
+"""Tests for the intelligence dashboard, document library and research evidence."""
 
 from __future__ import annotations
 

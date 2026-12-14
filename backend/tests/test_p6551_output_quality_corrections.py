@@ -1,4 +1,4 @@
-"""P6.5.5.1 corrections: missing-Draft wording, warning reconciliation, email safety."""
+"""Tests for missing draft messages, warning reconciliation and email safety."""
 import json
 from app.artifacts.content import email_content, normalise, sections
 from app.artifacts.rendering import render_docx

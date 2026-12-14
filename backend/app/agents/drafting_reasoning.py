@@ -27,8 +27,8 @@ DRAFTING_PROMPT_SHA256 = hashlib.sha256(DRAFTING_SYSTEM_PROMPT.encode()).hexdige
 MAX_DRAFTING_TASK_CHARACTERS = 8_000
 DEFAULT_DRAFTING_CONTEXT_CHARACTERS = 100_000
 MIN_DRAFTING_CONTEXT_CHARACTERS = 8_000
-# P6.5 measured 4,102 completion tokens on the longest repaired DOE task.
-# 6,000 keeps bounded headroom without returning to an unbounded response.
+# The longest measured drafting task used 4,102 completion tokens. The
+# 6,000-token limit allows room for comparable responses.
 DEFAULT_DRAFTING_MAX_OUTPUT_TOKENS = 6_000
 DEFAULT_DRAFTING_MAX_ATTEMPTS = 2
 _COMPACT_RETRY_INSTRUCTION = (

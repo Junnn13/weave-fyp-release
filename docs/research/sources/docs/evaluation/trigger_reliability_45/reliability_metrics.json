@@ -1,0 +1,9 @@
+{
+  "label_order": [
+    "External",
+    "Internal",
+    "Unclear / insufficient context"
+  ],
+  "cohens_kappa": 0.4739208633093526,
+  "observed_agreement": 0.7111111111111111
+}

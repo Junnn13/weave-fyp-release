@@ -1,4 +1,4 @@
-"""P6.1 deterministic multi-file and failure-transparency regressions.
+"""Deterministic tests for multi-file analysis and failure reporting.
 
 No live provider calls. These tests exercise the same extraction, retrieval,
 prompt assembly and provenance validation used by the production Document agent.

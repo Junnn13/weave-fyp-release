@@ -1,7 +1,4 @@
-"""Experimental v0.5 revision 1: source requirements, never production-selected.
-
-Distinct from the preserved 2026-10-13 rejected Drafting specialist.
-"""
+"""Development-only v0.5 router for source requirements."""
 from __future__ import annotations
 import hashlib
 from pydantic import BaseModel, ConfigDict, Field, StrictBool

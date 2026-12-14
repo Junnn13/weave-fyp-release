@@ -1,0 +1,41 @@
+benchmark_id,reference_route,predicted_route
+Route-01,Research -> Drafting,empty
+Route-02,Document,Document
+Route-03,Research -> Drafting,Research
+Route-04,Drafting,Document -> Drafting
+Route-05,Document,Document
+Route-06,Document -> Research,Document
+Route-07,Research,Document
+Route-08,Document -> Drafting,empty
+Route-09,empty,empty
+Route-10,Research -> Drafting,Drafting
+Route-11,Research,empty
+Route-12,Document -> Drafting,empty
+Route-13,Document,Document
+Route-14,Document -> Drafting,Document
+Route-15,Document -> Research,Document
+Route-16,Document -> Drafting,empty
+Route-17,Document,Document
+Route-18,Document -> Research -> Drafting,Document -> Research
+Route-19,Document -> Research -> Drafting,Document -> Research
+Route-20,Document,Document
+Route-21,Document -> Drafting,Drafting
+Route-22,Document -> Research,Document
+Route-23,empty,Document
+Route-24,Research,empty
+Route-25,Drafting,Document -> Drafting
+Route-26,empty,Document
+Route-27,Drafting,Document
+Route-28,Drafting,Document -> Drafting
+Route-29,Research,empty
+Route-30,Document -> Research -> Drafting,Document -> Research
+Route-31,Research -> Drafting,Research
+Route-32,Document -> Research,Document
+Route-33,Research -> Drafting,Drafting
+Route-34,empty,Document
+Route-35,Document -> Research -> Drafting,Document -> Research
+Route-36,Document -> Research,Document
+Route-37,empty,Document
+Route-38,Research,empty
+Route-39,Drafting,Document -> Drafting
+Route-40,Document -> Research -> Drafting,Document -> Research

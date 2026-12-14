@@ -1,0 +1,110 @@
+[
+  {
+    "source": "outputs/evaluation/dataset_v2_classical_model_cv.csv",
+    "packaged_path": "sources/outputs/evaluation/dataset_v2_classical_model_cv.csv",
+    "packaged_sha256": "6993a39b91a5f23d8dc559ba5b342a2a8cbbdfe2fb82ed88b4b2b175566940f7",
+    "changes": "Byte-for-byte copy of saved evidence"
+  },
+  {
+    "source": "outputs/evaluation/phase4_v2b_development_cv.csv",
+    "packaged_path": "sources/outputs/evaluation/phase4_v2b_development_cv.csv",
+    "packaged_sha256": "66886f34561b613dd96097c82714ec9f575398a5d2b32dab7d3a089d3a91409c",
+    "changes": "Byte-for-byte copy of saved evidence"
+  },
+  {
+    "source": "docs/implementation/full_agent_integration/verification.json",
+    "packaged_path": "sources/docs/implementation/full_agent_integration/verification.json",
+    "packaged_sha256": "2916dcf0cf0a8172396670a63e52920fb8eedfa5c3476155bb92a9ad1d059d1f",
+    "changes": "Allowlisted milestone status and test counts"
+  },
+  {
+    "source": "docs/implementation/document_upload/verification.json",
+    "packaged_path": "sources/docs/implementation/document_upload/verification.json",
+    "packaged_sha256": "19ec5cc74069ebf502d157777522686415409372c289cefa838de600b32f778a",
+    "changes": "Allowlisted milestone status and test counts"
+  },
+  {
+    "source": "docs/implementation/operational_dashboard/verification.json",
+    "packaged_path": "sources/docs/implementation/operational_dashboard/verification.json",
+    "packaged_sha256": "add6b2073813f35928f5a3d5750830ceeed080693fe3ce350fe3f54df7cc6c0c",
+    "changes": "Allowlisted milestone status and test counts"
+  },
+  {
+    "source": "docs/implementation/research_reliability_p31/verification.json",
+    "packaged_path": "sources/docs/implementation/research_reliability_p31/verification.json",
+    "packaged_sha256": "06edde09187d0d616c120a65506298f8123de54182530c41d58e3060dc3a939c",
+    "changes": "Allowlisted milestone status and test counts"
+  },
+  {
+    "source": "docs/implementation/full_agent_integration/final_matrix/summary.json",
+    "packaged_path": "sources/docs/implementation/full_agent_integration/final_matrix/summary.json",
+    "packaged_sha256": "22acacfc4f77a32e7515330c921ec50b7023da57747eaa0f47ab8eb0247fd552",
+    "changes": "Allowlisted workflow and outcome fields"
+  },
+  {
+    "source": "docs/implementation/research_reliability_p31/live_consistency_summary.json",
+    "packaged_path": "sources/docs/implementation/research_reliability_p31/live_consistency_summary.json",
+    "packaged_sha256": "eba6812acf6cb46480326212b388bf80ef2613b545c89a5f78f0280057dd8b5e",
+    "changes": "Allowlisted workflow counts"
+  },
+  {
+    "source": "docs/implementation/research_reliability_p31/live_attempt_matrix.csv",
+    "packaged_path": "sources/docs/implementation/research_reliability_p31/live_attempt_matrix.csv",
+    "packaged_sha256": "2dac78cb9041d688534bd56bc4f957bd04f0dfea31a500be513837ea3ba72c41",
+    "changes": "Replaced synthetic run identifiers with publication-only aliases"
+  },
+  {
+    "source": "docs/evaluation/trigger_reliability_45/reliability_metrics.json",
+    "packaged_path": "sources/docs/evaluation/trigger_reliability_45/reliability_metrics.json",
+    "packaged_sha256": "12444dc7e6200a92ea10995fb5ff8220158b11c8cc370966a65a6a00b68d5133",
+    "changes": "Allowlisted pooled metrics"
+  },
+  {
+    "source": "Pooled Trigger confusion matrix",
+    "packaged_path": "datasets/trigger-confusion-matrix.csv",
+    "packaged_sha256": "9da73c44d1814f4b4a919fb258a5d41eb3f25e6952b2eb1f03fbdd11fb1eff52",
+    "changes": "Generalised annotator column headings and omitted status column"
+  },
+  {
+    "source": "outputs/evaluation/phase5_final_classical_predictions.csv",
+    "packaged_path": "sources/outputs/evaluation/phase5_final_classical_predictions.csv",
+    "packaged_sha256": "13b510df56b13add666426246499d811e5ff00dc6cd16c4ade6f750680b577fb",
+    "changes": "Allowlisted benchmark identifiers, model names and five reference/prediction columns"
+  },
+  {
+    "source": "outputs/evaluation/phase5_final_classical_metrics.json",
+    "packaged_path": "sources/outputs/evaluation/phase5_final_classical_metrics.json",
+    "packaged_sha256": "6f1d32d961c1ccbf55f946a09131f1da64da3cf441c94c58a92ea40128f53af6",
+    "changes": "Allowlisted saved accuracy and macro F1"
+  },
+  {
+    "source": "data/evaluation/router_v04_final/router_v04_final_benchmark_v1.csv",
+    "packaged_path": "sources/data/evaluation/router_v04_final/router_v04_final_benchmark_v1.csv",
+    "packaged_sha256": "20f1cd8e30a706dc79673000db992065ed50b8aeff99bb46d39e110e0f78ca7c",
+    "changes": "Release-local aliases and researcher reference routes, with upstream linkage removed"
+  },
+  {
+    "source": "data/evaluation/router_v04_final/results/router_v021_final_predictions.csv",
+    "packaged_path": "sources/data/evaluation/router_v04_final/results/router_v021_final_predictions.csv",
+    "packaged_sha256": "db4017775917076e7e94e69e28462c54cde54920b22f88aff430e18a5f3e39fb",
+    "changes": "Release-local aliases and reference/predicted routes"
+  },
+  {
+    "source": "data/evaluation/router_v04_final/results/router_v03_final_predictions.csv",
+    "packaged_path": "sources/data/evaluation/router_v04_final/results/router_v03_final_predictions.csv",
+    "packaged_sha256": "15524c1beed5db31ed3a57e1db7b864b6cd33b328d4cc41a8900b69acb5e2f1c",
+    "changes": "Release-local aliases and reference/predicted routes"
+  },
+  {
+    "source": "data/evaluation/router_v04_final/results/router_v04_final_predictions.jsonl",
+    "packaged_path": "sources/data/evaluation/router_v04_final/results/router_v04_final_predictions.jsonl",
+    "packaged_sha256": "b9922c5797b7cdd4f472eab8ee23ce05753ec1f7021dfd1c773b837e566461c9",
+    "changes": "Release-local aliases and predicted routes"
+  },
+  {
+    "source": "data/evaluation/router_v04_final/results/router_v04_final_metrics.json",
+    "packaged_path": "sources/data/evaluation/router_v04_final/results/router_v04_final_metrics.json",
+    "packaged_sha256": "c7d5b7ab4bbe85b413052cbf20e26a0ae7d76c7fccf184a4ca809c05b9f09c07",
+    "changes": "Allowlisted saved ordered exact and micro F1 metrics"
+  }
+]

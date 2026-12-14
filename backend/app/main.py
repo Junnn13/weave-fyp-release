@@ -1,8 +1,4 @@
-"""Application routing service entry point.
-
-HTTP endpoint wiring remains deferred, but application callers route through
-the selected production router here.
-"""
+"""Application entry point for the production capability router."""
 from __future__ import annotations
 
 from app.llm.base import LLMProvider

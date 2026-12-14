@@ -1,0 +1,9 @@
+round,workflow,task_id,task_outcome,research_status,validation_outcome,research_model_attempts,rejected_responses,provider_finish_reasons,accepted
+round_1,research,Trial-01,success,success,passed_first_attempt,1,0,stop,True
+round_1,research_drafting,Trial-02,success,success,passed_after_retry,2,1,length+stop,True
+round_1,A,Trial-03,success,success,passed_first_attempt,1,0,stop,True
+round_1,B,Trial-04,success,success,passed_first_attempt,1,0,stop,True
+round_2,A,Trial-05,success,success,passed_first_attempt,1,0,stop,True
+round_2,B,Trial-06,success,success,passed_first_attempt,1,0,stop,True
+round_3,A,Trial-07,success,success,passed_first_attempt,1,0,stop,True
+round_3,B,Trial-08,success,success,passed_first_attempt,1,0,stop,True

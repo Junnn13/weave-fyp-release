@@ -1,4 +1,4 @@
-"""P6.5.3 retrieval, Drafting warning and partial-completion regressions."""
+"""Tests for retrieval, Drafting warnings and partial completion."""
 from __future__ import annotations
 
 import json

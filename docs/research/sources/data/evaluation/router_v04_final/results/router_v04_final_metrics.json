@@ -1,0 +1,19 @@
+{
+  "conditions": {
+    "router_v021": {
+      "exact_match_count": 6,
+      "ordered_exact_accuracy": 0.15,
+      "micro_f1": 0.6
+    },
+    "router_v03": {
+      "exact_match_count": 10,
+      "ordered_exact_accuracy": 0.25,
+      "micro_f1": 0.631578947368421
+    },
+    "router_v04": {
+      "exact_match_count": 31,
+      "ordered_exact_accuracy": 0.775,
+      "micro_f1": 0.9189189189189189
+    }
+  }
+}
